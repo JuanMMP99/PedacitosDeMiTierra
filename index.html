@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casa Tilcajete — Alebrijes Artesanales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="es">ES</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <nav class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#inicio" class="nav__logo">
+          <span data-i18n="nav.logo">Casa Tilcajete</span>
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
+          <li><a href="#nosotros" data-i18n="nav.nosotros">Nosotros</a></li>
+          <li><a href="#catalogo" data-i18n="nav.catalogo">Catálogo</a></li>
+          <li><a href="#galeria" data-i18n="nav.galeria">Galería</a></li>
+          <li><a href="#visita" data-i18n="nav.visita">Visítanos</a></li>
+          <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
+          <li>
+            <button class="btn-cart" id="cartBtn" aria-label="Carrito">
+              🛒 <span class="cart-count" id="cartCount">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+      <div class="hero__bg"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-i18n="hero.eyebrow">
+          Taller artesanal · San Martín Tilcajete, Oaxaca
+        </p>
+        <h1 class="hero__title">
+          <span data-i18n="hero.title">Alebrijes de Oaxaca</span><br /><em
+            ><span data-i18n="hero.titleEm">hechos a madera y color</span></em
+          >
+        </h1>
+        <p class="hero__sub" data-i18n="hero.subtitle">
+          Cada alebrije nace de nuestras manos, guiado por la tradición zapoteca
+          y la visión de nuestros artesanos. Piezas únicas que llevan consigo
+          siglos de historia.
+        </p>
+        <div class="hero__actions">
+          <a
+            href="#catalogo"
+            class="btn btn--primary"
+            data-i18n="hero.btnCatalog"
+            >Ver catálogo</a
+          >
+          <a href="#nosotros" class="btn btn--ghost" data-i18n="hero.btnStory"
+            >Conoce nuestra historia</a
+          >
+        </div>
+      </div>
+      <div class="hero__ornament">
+        <svg
+          viewBox="0 0 200 200"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M100 10 L120 80 L190 100 L120 120 L100 190 L80 120 L10 100 L80 80 Z"
+            stroke="#D4A853"
+            stroke-width="1"
+            fill="none"
+          />
+          <path
+            d="M100 30 L115 85 L170 100 L115 115 L100 170 L85 115 L30 100 L85 85 Z"
+            stroke="#D4A853"
+            stroke-width="0.5"
+            fill="none"
+            opacity="0.5"
+          />
+          <circle cx="100" cy="100" r="8" fill="#D4A853" />
+        </svg>
+      </div>
+    </section>
+
+    <div class="ornament-divider"></div>
+
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about__text">
+            <p class="section__eyebrow" data-i18n="about.eyebrow">
+              Acerca de nosotros
+            </p>
+            <h2 class="section__title">
+              <span data-i18n="about.title">Cuatro generaciones</span
+              ><br /><span data-i18n="about.titleEm">de magia artesanal</span>
+            </h2>
+            <p data-i18n="about.p1">
+              Casa Tilcajete nació en el corazón de San Martín Tilcajete, el
+              pueblo oaxaqueño reconocido mundialmente por sus alebrijes de
+              madera copal. Desde 1952, nuestra familia ha transmitido de mano
+              en mano el arte de dar vida a seres fantásticos.
+            </p>
+            <p data-i18n="about.p2">
+              Cada pieza atraviesa semanas de trabajo: la selección del copal,
+              el tallado a mano, el secado al sol y la pintura con pigmentos
+              naturales. No hacemos alebrijes en serie — cada uno es una obra de
+              autor con su propio nombre y espíritu.
+            </p>
+            <div class="about__stats">
+              <div class="stat">
+                <span class="stat__num" data-i18n="about.stat1">+70</span>
+                <span class="stat__label" data-i18n="about.stat1Label"
+                  >años de tradición</span
+                >
+              </div>
+              <div class="stat">
+                <span class="stat__num" data-i18n="about.stat2">4</span>
+                <span class="stat__label" data-i18n="about.stat2Label"
+                  >generaciones artesanas</span
+                >
+              </div>
+              <div class="stat">
+                <span class="stat__num" data-i18n="about.stat3">32</span>
+                <span class="stat__label" data-i18n="about.stat3Label"
+                  >países alcanzados</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="about__visual">
+            <div class="about__img-frame">
+              <img src="" alt="Artesano trabajando un alebrije" />
+              <div class="about__img-badge">
+                <span data-i18n="about.badge1">Hecho a mano</span>
+                <span data-i18n="about.badge2">100% copal oaxaqueño</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider"></div>
+
+    <section class="section section--warm" id="catalogo">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow" data-i18n="catalog.eyebrow">
+            Nuestras obras
+          </p>
+          <h2 class="section__title" data-i18n="catalog.title">
+            Catálogo de alebrijes
+          </h2>
+          <p class="section__desc" data-i18n="catalog.description">
+            Piezas únicas talladas en madera copal y pintadas a mano con colores
+            naturales. Cada alebrije viene con certificado de autenticidad.
+          </p>
+        </div>
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <div class="ornament-divider"></div>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow" data-i18n="gallery.eyebrow">
+            Galería de fotos
+          </p>
+          <h2 class="section__title" data-i18n="gallery.title">
+            El proceso detrás de cada pieza
+          </h2>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <div class="ornament-divider"></div>
+
+    <section class="section section--dark" id="visita">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit__info">
+            <p
+              class="section__eyebrow"
+              style="color: #d4a853"
+              data-i18n="visit.eyebrow"
+            >
+              Visítanos
+            </p>
+            <h2 class="section__title" style="color: #faf6f0">
+              <span data-i18n="visit.title">Ven a conocer</span><br /><span
+                data-i18n="visit.titleEm"
+                >el taller</span
+              >
+            </h2>
+            <p style="color: #ccc" data-i18n="visit.description">
+              Abrimos nuestras puertas para que veas de cerca cómo nacen los
+              alebrijes. Puedes ver a los artesanos trabajar, escoger piezas del
+              taller y llevarte un recuerdo auténtico de Oaxaca.
+            </p>
+            <div class="visit__hours">
+              <div class="hours-item">
+                <span data-i18n="visit.hours.mondayFriday"
+                  >Lunes — Viernes</span
+                >
+                <span>9:00 — 18:00</span>
+              </div>
+              <div class="hours-item">
+                <span data-i18n="visit.hours.saturday">Sábado</span>
+                <span>9:00 — 15:00</span>
+              </div>
+              <div class="hours-item">
+                <span data-i18n="visit.hours.sunday">Domingo</span>
+                <span data-i18n="visit.hours.closed">Cerrado</span>
+              </div>
+            </div>
+            <h3
+              style="
+                color: #faf6f0;
+                margin-top: 2rem;
+                margin-bottom: 1rem;
+                font-family: &quot;Playfair Display&quot;, serif;
+              "
+              data-i18n="visit.scheduleTitle"
+            >
+              Agenda tu visita
+            </h3>
+            <form class="visit-form" id="visitForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label data-i18n="visit.form.name">Nombre completo</label>
+                  <input type="text" id="visitName" placeholder="" required />
+                </div>
+                <div class="form-group">
+                  <label data-i18n="visit.form.phone"
+                    >Teléfono / WhatsApp</label
+                  >
+                  <input
+                    type="tel"
+                    id="visitPhone"
+                    placeholder="+52 951 000 0000"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label data-i18n="visit.form.date">Fecha de visita</label>
+                  <input type="date" id="visitDate" required />
+                </div>
+                <div class="form-group">
+                  <label data-i18n="visit.form.people"
+                    >Número de personas</label
+                  >
+                  <input
+                    type="number"
+                    id="visitPeople"
+                    min="1"
+                    max="20"
+                    placeholder="1"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label data-i18n="visit.form.message">Mensaje (opcional)</label>
+                <textarea id="visitMessage" placeholder="" rows="3"></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn--gold"
+                data-i18n="visit.form.submit"
+              >
+                Enviar por WhatsApp
+              </button>
+            </form>
+          </div>
+          <div class="visit__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.894!2d-96.7547!3d16.8955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c722f39196b3f7%3A0x7c6f4a5e1c2e3a4b!2sSan%20Mart%C3%ADn%20Tilcajete%2C%20Oaxaca!5e0!3m2!1ses!2smx!4v1"
+              width="100%"
+              height="400"
+              style="border: 0; border-radius: 4px"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación San Martín Tilcajete"
+            >
+            </iframe>
+            <div class="visit__address">
+              <strong>📍 </strong
+              ><span data-i18n="visit.address"
+                >Calle Juárez 12, San Martín Tilcajete, Ocotlán de Morelos,
+                Oaxaca, México. CP 71506</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider"></div>
+
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="section__header">
+          <p class="section__eyebrow" data-i18n="contact.eyebrow">
+            Contáctanos
+          </p>
+          <h2 class="section__title" data-i18n="contact.title">
+            Estamos aquí para ti
+          </h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-card__icon">📞</div>
+            <h3 data-i18n="contact.phone">Teléfono</h3>
+            <p>+52 951 234 5678</p>
+            <p>+52 951 234 5679</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">💬</div>
+            <h3 data-i18n="contact.whatsapp">WhatsApp</h3>
+            <a
+              href="#"
+              target="_blank"
+              class="btn btn--primary"
+              style="margin-top: 0.5rem"
+              data-i18n="contact.writeUs"
+              >Escríbenos</a
+            >
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">✉️</div>
+            <h3 data-i18n="contact.email">Correo</h3>
+            <p>ventas@casatilcajete.mx</p>
+            <p>info@casatilcajete.mx</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">📱</div>
+            <h3 data-i18n="contact.social">Redes sociales</h3>
+            <div class="social-links">
+              <a href="#" aria-label="Instagram" data-i18n="contact.instagram"
+                >Instagram</a
+              >
+              <a href="#" aria-label="Facebook" data-i18n="contact.facebook"
+                >Facebook</a
+              >
+              <a href="#" aria-label="TikTok" data-i18n="contact.tiktok"
+                >TikTok</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <div>
+            <p class="nav__logo" style="font-size: 1.3rem">
+              ✦ <span data-i18n="nav.logo">Casa Tilcajete</span>
+            </p>
+            <p
+              style="color: #999; font-size: 0.875rem; margin-top: 0.5rem"
+              data-i18n="footer.tagline"
+            >
+              Alebrijes artesanales desde 1952
+            </p>
+          </div>
+          <p style="color: #666; font-size: 0.8rem">
+            <span data-i18n="footer.copyright"
+              >Casa Tilcajete · San Martín Tilcajete, Oaxaca, México</span
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-overlay" id="buyModal">
+      <div class="modal">
+        <button class="modal__close" id="closeModal">✕</button>
+        <h3 class="modal__title" data-i18n="buyModal.title">
+          Datos para tu pedido
+        </h3>
+        <p class="modal__subtitle" id="modalProductName"></p>
+        <form class="modal-form" id="buyForm">
+          <div class="form-group">
+            <label data-i18n="buyModal.name">Nombre completo</label>
+            <input type="text" id="buyName" placeholder="" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="buyModal.phone">WhatsApp</label>
+            <input
+              type="tel"
+              id="buyPhone"
+              placeholder="+52 951 000 0000"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label data-i18n="buyModal.email">Correo electrónico</label>
+            <input type="email" id="buyEmail" placeholder="" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="buyModal.city">Ciudad / Estado</label>
+            <input type="text" id="buyCity" placeholder="" />
+          </div>
+          <div class="form-group">
+            <label data-i18n="buyModal.shipping">¿Requieres envío?</label>
+            <select id="buyShipping">
+              <option value="no" data-i18n="buyModal.shippingNo">
+                No, recogeré en taller
+              </option>
+              <option value="si" data-i18n="buyModal.shippingYes">
+                Sí, envío a domicilio
+              </option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="buyModal.note">Mensaje adicional</label>
+            <textarea id="buyNote" rows="3" placeholder=""></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn btn--gold"
+            style="width: 100%"
+            data-i18n="buyModal.submit"
+          >
+            Enviar pedido por WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay">
+      <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer__header">
+          <h3 data-i18n="cart.title">Tu carrito</h3>
+          <button id="closeCart">✕</button>
+        </div>
+        <div class="cart-drawer__items" id="cartItems">
+          <p class="cart-empty" data-i18n="cart.empty">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-drawer__footer" id="cartFooter" style="display: none">
+          <div class="cart-total">
+            <span data-i18n="cart.total">Total:</span>
+            <span id="cartTotal">$0 MXN</span>
+          </div>
+          <button
+            class="btn btn--gold"
+            id="checkoutBtn"
+            style="width: 100%"
+            data-i18n="cart.checkout"
+          >
+            Comprar por WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Idiomas -->
+    <script src="locales/es.js"></script>
+    <script src="locales/en.js"></script>
+
+    <!-- Datos -->
+    <script src="data.js"></script>
+
+    <!-- Main -->
+    <script src="main.js"></script>
+  </body>
+</html>
