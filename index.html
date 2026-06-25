@@ -1,488 +1,526 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Casa Tilcajete — Alebrijes Artesanales</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="lang-switcher">
-      <button class="lang-btn active" data-lang="es">ES</button>
-      <button class="lang-btn" data-lang="en">EN</button>
-    </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <nav class="nav" id="nav">
-      <div class="nav__inner">
-        <a href="#inicio" class="nav__logo">
-          <span data-i18n="nav.logo">Casa Tilcajete</span>
-        </a>
-        <button class="nav__burger" id="burger" aria-label="Menú">
+  <!-- ===== SEO BÁSICO ===== -->
+  <title>Taller [Nombre] | Alebrijes y Figuras Talladas en Madera de Oaxaca</title>
+  <meta name="description" content="Taller artesanal en [Pueblo], Oaxaca, dedicado a la talla en madera de alebrijes, tonas y nahuales desde [año]. Tradición zapoteca hecha a mano." />
+  <meta name="keywords" content="alebrijes oaxaca, talla en madera, artesanía zapoteca, tonas y nahuales, taller artesanal oaxaca, copal tallado, arte popular mexicano" />
+  <meta name="author" content="Taller [Nombre]" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nombredeltaller.com/" />
+
+  <!-- ===== ALTERNATES DE IDIOMA (hreflang) ===== -->
+  <link rel="alternate" hreflang="es" href="https://www.nombredeltaller.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.nombredeltaller.com/en" />
+  <link rel="alternate" hreflang="x-default" href="https://www.nombredeltaller.com/" />
+
+  <!-- ===== OPEN GRAPH / REDES ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Taller [Nombre] | Alebrijes y Figuras Talladas en Madera de Oaxaca" />
+  <meta property="og:description" content="Taller artesanal en [Pueblo], Oaxaca, dedicado a la talla en madera de alebrijes, tonas y nahuales desde [año]." />
+  <meta property="og:image" content="https://www.nombredeltaller.com/assets/img/og-cover.jpg" />
+  <meta property="og:url" content="https://www.nombredeltaller.com/" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Taller [Nombre]" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Taller [Nombre] | Alebrijes y Figuras Talladas en Madera de Oaxaca" />
+  <meta name="twitter:description" content="Tradición zapoteca de talla en madera, hecha a mano en Oaxaca, México." />
+  <meta name="twitter:image" content="https://www.nombredeltaller.com/assets/img/og-cover.jpg" />
+
+  <!-- ===== ICONOS ===== -->
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+
+  <!-- ===== TIPOGRAFÍA ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ===== ESTILOS ===== -->
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/base.css" />
+  <link rel="stylesheet" href="/assets/css/animaciones.css" />
+  <link rel="stylesheet" href="/assets/css/header.css" />
+  <link rel="stylesheet" href="/assets/css/home.css" />
+  <link rel="stylesheet" href="/assets/css/footer.css" />
+  <link rel="stylesheet" href="/assets/css/whatsapp.css" />
+
+  <!-- ===== DATOS ESTRUCTURADOS (Schema.org) — ayuda directa al SEO ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Taller [Nombre]",
+    "image": "https://www.nombredeltaller.com/assets/img/og-cover.jpg",
+    "description": "Taller artesanal dedicado a la talla en madera de alebrijes, tonas y nahuales en Oaxaca, México.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle [Nombre] #0",
+      "addressLocality": "[Pueblo]",
+      "addressRegion": "Oaxaca",
+      "postalCode": "71000",
+      "addressCountry": "MX"
+    },
+    "telephone": "+52-951-000-0000",
+    "url": "https://www.nombredeltaller.com/",
+    "openingHours": "Mo-Su 09:00-18:00",
+    "sameAs": [
+      "https://facebook.com/",
+      "https://instagram.com/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER
+  ============================================ -->
+  <header class="header">
+    <div class="contenedor header__interior">
+      <a href="/" class="header__logo">
+        <img src="/assets/img/logo.png" alt="Taller [Nombre]" class="header__logo-img" />
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <a href="/" class="header__nav-link" data-i18n="nav.inicio">Inicio</a>
+        <a href="/nosotros" class="header__nav-link" data-i18n="nav.nosotros">Nosotros</a>
+        <a href="/proceso" class="header__nav-link" data-i18n="nav.proceso">El Proceso</a>
+        <a href="/galeria" class="header__nav-link" data-i18n="nav.galeria">Galería</a>
+        <a href="/experiencias" class="header__nav-link" data-i18n="nav.experiencias">Experiencias</a>
+        <a href="/contacto" class="header__nav-link" data-i18n="nav.contacto">Contacto</a>
+      </nav>
+
+      <div class="header__acciones">
+        <div class="selector-idioma" role="group" aria-label="Selector de idioma">
+          <button type="button" data-idioma-switch="es">ES</button>
+          <span class="separador">/</span>
+          <button type="button" data-idioma-switch="en">EN</button>
+        </div>
+
+        <button class="boton-menu-movil" aria-label="Abrir menú" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
-        <ul class="nav__links" id="navLinks">
-          <li><a href="#inicio" data-i18n="nav.inicio">Inicio</a></li>
-          <li><a href="#nosotros" data-i18n="nav.nosotros">Nosotros</a></li>
-          <li><a href="#catalogo" data-i18n="nav.catalogo">Catálogo</a></li>
-          <li><a href="#galeria" data-i18n="nav.galeria">Galería</a></li>
-          <li><a href="#visita" data-i18n="nav.visita">Visítanos</a></li>
-          <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
-          <li>
-            <button class="btn-cart" id="cartBtn" aria-label="Carrito">
-              🛒 <span class="cart-count" id="cartCount">0</span>
-            </button>
-          </li>
-        </ul>
       </div>
-    </nav>
+    </div>
+  </header>
 
-    <section class="hero" id="inicio">
-      <div class="hero__bg"></div>
-      <div class="hero__content">
-        <p class="hero__eyebrow" data-i18n="hero.eyebrow">
-          Taller artesanal · San Martín Tilcajete, Oaxaca
-        </p>
-        <h1 class="hero__title">
-          <span data-i18n="hero.title">Alebrijes de Oaxaca</span><br /><em
-            ><span data-i18n="hero.titleEm">hechos a madera y color</span></em
-          >
-        </h1>
-        <p class="hero__sub" data-i18n="hero.subtitle">
-          Cada alebrije nace de nuestras manos, guiado por la tradición zapoteca
-          y la visión de nuestros artesanos. Piezas únicas que llevan consigo
-          siglos de historia.
-        </p>
-        <div class="hero__actions">
-          <a
-            href="#catalogo"
-            class="btn btn--primary"
-            data-i18n="hero.btnCatalog"
-            >Ver catálogo</a
-          >
-          <a href="#nosotros" class="btn btn--ghost" data-i18n="hero.btnStory"
-            >Conoce nuestra historia</a
-          >
-        </div>
-      </div>
-      <div class="hero__ornament">
-        <svg
-          viewBox="0 0 200 200"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M100 10 L120 80 L190 100 L120 120 L100 190 L80 120 L10 100 L80 80 Z"
-            stroke="#D4A853"
-            stroke-width="1"
-            fill="none"
-          />
-          <path
-            d="M100 30 L115 85 L170 100 L115 115 L100 170 L85 115 L30 100 L85 85 Z"
-            stroke="#D4A853"
-            stroke-width="0.5"
-            fill="none"
-            opacity="0.5"
-          />
-          <circle cx="100" cy="100" r="8" fill="#D4A853" />
-        </svg>
-      </div>
-    </section>
+  <!-- Menú móvil de pantalla completa -->
+  <nav class="menu-movil" aria-label="Navegación móvil">
+    <a href="/" class="menu-movil__link" data-i18n="nav.inicio">Inicio</a>
+    <a href="/nosotros" class="menu-movil__link" data-i18n="nav.nosotros">Nosotros</a>
+    <a href="/proceso" class="menu-movil__link" data-i18n="nav.proceso">El Proceso</a>
+    <a href="/galeria" class="menu-movil__link" data-i18n="nav.galeria">Galería</a>
+    <a href="/experiencias" class="menu-movil__link" data-i18n="nav.experiencias">Experiencias</a>
+    <a href="/contacto" class="menu-movil__link" data-i18n="nav.contacto">Contacto</a>
 
-    <div class="ornament-divider"></div>
+    <div class="menu-movil__pie">
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+    </div>
+  </nav>
 
-    <section class="section" id="nosotros">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about__text">
-            <p class="section__eyebrow" data-i18n="about.eyebrow">
-              Acerca de nosotros
-            </p>
-            <h2 class="section__title">
-              <span data-i18n="about.title">Cuatro generaciones</span
-              ><br /><span data-i18n="about.titleEm">de magia artesanal</span>
-            </h2>
-            <p data-i18n="about.p1">
-              Casa Tilcajete nació en el corazón de San Martín Tilcajete, el
-              pueblo oaxaqueño reconocido mundialmente por sus alebrijes de
-              madera copal. Desde 1952, nuestra familia ha transmitido de mano
-              en mano el arte de dar vida a seres fantásticos.
-            </p>
-            <p data-i18n="about.p2">
-              Cada pieza atraviesa semanas de trabajo: la selección del copal,
-              el tallado a mano, el secado al sol y la pintura con pigmentos
-              naturales. No hacemos alebrijes en serie — cada uno es una obra de
-              autor con su propio nombre y espíritu.
-            </p>
-            <div class="about__stats">
-              <div class="stat">
-                <span class="stat__num" data-i18n="about.stat1">+70</span>
-                <span class="stat__label" data-i18n="about.stat1Label"
-                  >años de tradición</span
-                >
-              </div>
-              <div class="stat">
-                <span class="stat__num" data-i18n="about.stat2">4</span>
-                <span class="stat__label" data-i18n="about.stat2Label"
-                  >generaciones artesanas</span
-                >
-              </div>
-              <div class="stat">
-                <span class="stat__num" data-i18n="about.stat3">32</span>
-                <span class="stat__label" data-i18n="about.stat3Label"
-                  >países alcanzados</span
-                >
+  <main>
+
+    <!-- ============================================
+         HERO / CARRUSEL (3 slides)
+    ============================================ -->
+    <section class="hero">
+      <div class="hero__mancha" aria-hidden="true"></div>
+
+      <div class="contenedor hero__carrusel" data-carrusel aria-roledescription="carrusel" aria-label="Presentación del taller">
+        <div class="hero__slides">
+
+          <!-- Slide 1 -->
+          <article class="hero__slide activo" data-slide aria-hidden="false">
+            <div class="hero__contenido">
+              <p class="eyebrow eyebrow-linea" data-animar="subir" data-i18n="home.hero.slides.0.eyebrow">
+                San Martín Tilcajete · Oaxaca, México
+              </p>
+              <h1 class="hero__titulo" data-animar="subir" data-animar-retraso="1" data-i18n="home.hero.slides.0.titulo">
+                Tonas y Nahuales,<br />talladas en madera
+              </h1>
+              <p class="hero__subtitulo" data-animar="subir" data-animar-retraso="2" data-i18n="home.hero.slides.0.subtitulo">
+                Desde 1994 damos vida a figuras de copal con las manos, el tiempo y la memoria de nuestros abuelos.
+              </p>
+              <div class="hero__acciones" data-animar="subir" data-animar-retraso="3">
+                <a href="/nosotros" class="boton boton--primario" data-i18n="home.hero.slides.0.ctaPrimario">Conoce nuestra historia</a>
+                <a href="/galeria" class="boton boton--secundario" data-i18n="home.hero.slides.0.ctaSecundario">Ver la colección</a>
               </div>
             </div>
-          </div>
-          <div class="about__visual">
-            <div class="about__img-frame">
-              <img src="" alt="Artesano trabajando un alebrije" />
-              <div class="about__img-badge">
-                <span data-i18n="about.badge1">Hecho a mano</span>
-                <span data-i18n="about.badge2">100% copal oaxaqueño</span>
+            <div class="hero__visual">
+              <img src="/assets/img/hero-figura-1.jpg" data-i18n-alt="home.hero.slides.0.imgAlt" alt="Figura de alebrije tallada a mano en madera de copal" loading="eager" width="900" height="1125" />
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero__slide" data-slide aria-hidden="true">
+            <div class="hero__contenido">
+              <p class="eyebrow eyebrow-linea" data-i18n="home.hero.slides.1.eyebrow">El oficio</p>
+              <h1 class="hero__titulo" data-i18n="home.hero.slides.1.titulo">
+                Cada pieza se talla<br />a punta de cuchillo
+              </h1>
+              <p class="hero__subtitulo" data-i18n="home.hero.slides.1.subtitulo">
+                Sin moldes ni plantillas. Cada figura nace única de las manos de nuestros artesanos.
+              </p>
+              <div class="hero__acciones">
+                <a href="/proceso" class="boton boton--primario" data-i18n="home.hero.slides.1.ctaPrimario">Descubre el proceso</a>
+                <a href="/experiencias" class="boton boton--secundario" data-i18n="home.hero.slides.1.ctaSecundario">Vive la experiencia</a>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
+            <div class="hero__visual">
+              <img src="/assets/img/hero-figura-2.jpg" data-i18n-alt="home.hero.slides.1.imgAlt" alt="Artesano tallando una figura de madera con cuchillo" loading="lazy" width="900" height="1125" />
+            </div>
+          </article>
 
-    <div class="ornament-divider"></div>
-
-    <section class="section section--warm" id="catalogo">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__eyebrow" data-i18n="catalog.eyebrow">
-            Nuestras obras
-          </p>
-          <h2 class="section__title" data-i18n="catalog.title">
-            Catálogo de alebrijes
-          </h2>
-          <p class="section__desc" data-i18n="catalog.description">
-            Piezas únicas talladas en madera copal y pintadas a mano con colores
-            naturales. Cada alebrije viene con certificado de autenticidad.
-          </p>
-        </div>
-        <div class="catalog-grid" id="catalogGrid"></div>
-      </div>
-    </section>
-
-    <div class="ornament-divider"></div>
-
-    <section class="section" id="galeria">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__eyebrow" data-i18n="gallery.eyebrow">
-            Galería de fotos
-          </p>
-          <h2 class="section__title" data-i18n="gallery.title">
-            El proceso detrás de cada pieza
-          </h2>
-        </div>
-        <div class="gallery-grid" id="galleryGrid"></div>
-      </div>
-    </section>
-
-    <div class="ornament-divider"></div>
-
-    <section class="section section--dark" id="visita">
-      <div class="container">
-        <div class="visit-grid">
-          <div class="visit__info">
-            <p
-              class="section__eyebrow"
-              style="color: #d4a853"
-              data-i18n="visit.eyebrow"
-            >
-              Visítanos
-            </p>
-            <h2 class="section__title" style="color: #faf6f0">
-              <span data-i18n="visit.title">Ven a conocer</span><br /><span
-                data-i18n="visit.titleEm"
-                >el taller</span
-              >
-            </h2>
-            <p style="color: #ccc" data-i18n="visit.description">
-              Abrimos nuestras puertas para que veas de cerca cómo nacen los
-              alebrijes. Puedes ver a los artesanos trabajar, escoger piezas del
-              taller y llevarte un recuerdo auténtico de Oaxaca.
-            </p>
-            <div class="visit__hours">
-              <div class="hours-item">
-                <span data-i18n="visit.hours.mondayFriday"
-                  >Lunes — Viernes</span
-                >
-                <span>9:00 — 18:00</span>
-              </div>
-              <div class="hours-item">
-                <span data-i18n="visit.hours.saturday">Sábado</span>
-                <span>9:00 — 15:00</span>
-              </div>
-              <div class="hours-item">
-                <span data-i18n="visit.hours.sunday">Domingo</span>
-                <span data-i18n="visit.hours.closed">Cerrado</span>
+          <!-- Slide 3 -->
+          <article class="hero__slide" data-slide aria-hidden="true">
+            <div class="hero__contenido">
+              <p class="eyebrow eyebrow-linea" data-i18n="home.hero.slides.2.eyebrow">El taller</p>
+              <h1 class="hero__titulo" data-i18n="home.hero.slides.2.titulo">
+                Tres décadas de<br />comunalidad zapoteca
+              </h1>
+              <p class="hero__subtitulo" data-i18n="home.hero.slides.2.subtitulo">
+                Un espacio donde enseñamos, compartimos y contribuimos, generación tras generación.
+              </p>
+              <div class="hero__acciones">
+                <a href="/nosotros" class="boton boton--primario" data-i18n="home.hero.slides.2.ctaPrimario">Conócenos</a>
+                <a href="/contacto" class="boton boton--secundario" data-i18n="home.hero.slides.2.ctaSecundario">Visítanos</a>
               </div>
             </div>
-            <h3
-              style="
-                color: #faf6f0;
-                margin-top: 2rem;
-                margin-bottom: 1rem;
-                font-family: &quot;Playfair Display&quot;, serif;
-              "
-              data-i18n="visit.scheduleTitle"
-            >
-              Agenda tu visita
-            </h3>
-            <form class="visit-form" id="visitForm">
-              <div class="form-row">
-                <div class="form-group">
-                  <label data-i18n="visit.form.name">Nombre completo</label>
-                  <input type="text" id="visitName" placeholder="" required />
-                </div>
-                <div class="form-group">
-                  <label data-i18n="visit.form.phone"
-                    >Teléfono / WhatsApp</label
-                  >
-                  <input
-                    type="tel"
-                    id="visitPhone"
-                    placeholder="+52 951 000 0000"
-                    required
-                  />
-                </div>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label data-i18n="visit.form.date">Fecha de visita</label>
-                  <input type="date" id="visitDate" required />
-                </div>
-                <div class="form-group">
-                  <label data-i18n="visit.form.people"
-                    >Número de personas</label
-                  >
-                  <input
-                    type="number"
-                    id="visitPeople"
-                    min="1"
-                    max="20"
-                    placeholder="1"
-                    required
-                  />
-                </div>
-              </div>
-              <div class="form-group">
-                <label data-i18n="visit.form.message">Mensaje (opcional)</label>
-                <textarea id="visitMessage" placeholder="" rows="3"></textarea>
-              </div>
-              <button
-                type="submit"
-                class="btn btn--gold"
-                data-i18n="visit.form.submit"
-              >
-                Enviar por WhatsApp
-              </button>
-            </form>
-          </div>
-          <div class="visit__map">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.894!2d-96.7547!3d16.8955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c722f39196b3f7%3A0x7c6f4a5e1c2e3a4b!2sSan%20Mart%C3%ADn%20Tilcajete%2C%20Oaxaca!5e0!3m2!1ses!2smx!4v1"
-              width="100%"
-              height="400"
-              style="border: 0; border-radius: 4px"
-              allowfullscreen
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Ubicación San Martín Tilcajete"
-            >
-            </iframe>
-            <div class="visit__address">
-              <strong>📍 </strong
-              ><span data-i18n="visit.address"
-                >Calle Juárez 12, San Martín Tilcajete, Ocotlán de Morelos,
-                Oaxaca, México. CP 71506</span
-              >
+            <div class="hero__visual">
+              <img src="/assets/img/hero-figura-3.jpg" data-i18n-alt="home.hero.slides.2.imgAlt" alt="Vista general del taller artesanal en Oaxaca" loading="lazy" width="900" height="1125" />
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
+          </article>
 
-    <div class="ornament-divider"></div>
-
-    <section class="section" id="contacto">
-      <div class="container">
-        <div class="section__header">
-          <p class="section__eyebrow" data-i18n="contact.eyebrow">
-            Contáctanos
-          </p>
-          <h2 class="section__title" data-i18n="contact.title">
-            Estamos aquí para ti
-          </h2>
         </div>
-        <div class="contact-grid">
-          <div class="contact-card">
-            <div class="contact-card__icon">📞</div>
-            <h3 data-i18n="contact.phone">Teléfono</h3>
-            <p>+52 951 234 5678</p>
-            <p>+52 951 234 5679</p>
-          </div>
-          <div class="contact-card">
-            <div class="contact-card__icon">💬</div>
-            <h3 data-i18n="contact.whatsapp">WhatsApp</h3>
-            <a
-              href="#"
-              target="_blank"
-              class="btn btn--primary"
-              style="margin-top: 0.5rem"
-              data-i18n="contact.writeUs"
-              >Escríbenos</a
-            >
-          </div>
-          <div class="contact-card">
-            <div class="contact-card__icon">✉️</div>
-            <h3 data-i18n="contact.email">Correo</h3>
-            <p>ventas@casatilcajete.mx</p>
-            <p>info@casatilcajete.mx</p>
-          </div>
-          <div class="contact-card">
-            <div class="contact-card__icon">📱</div>
-            <h3 data-i18n="contact.social">Redes sociales</h3>
-            <div class="social-links">
-              <a href="#" aria-label="Instagram" data-i18n="contact.instagram"
-                >Instagram</a
-              >
-              <a href="#" aria-label="Facebook" data-i18n="contact.facebook"
-                >Facebook</a
-              >
-              <a href="#" aria-label="TikTok" data-i18n="contact.tiktok"
-                >TikTok</a
-              >
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <footer class="footer">
-      <div class="container">
-        <div class="footer__inner">
-          <div>
-            <p class="nav__logo" style="font-size: 1.3rem">
-              ✦ <span data-i18n="nav.logo">Casa Tilcajete</span>
-            </p>
-            <p
-              style="color: #999; font-size: 0.875rem; margin-top: 0.5rem"
-              data-i18n="footer.tagline"
-            >
-              Alebrijes artesanales desde 1952
-            </p>
-          </div>
-          <p style="color: #666; font-size: 0.8rem">
-            <span data-i18n="footer.copyright"
-              >Casa Tilcajete · San Martín Tilcajete, Oaxaca, México</span
-            >
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <div class="modal-overlay" id="buyModal">
-      <div class="modal">
-        <button class="modal__close" id="closeModal">✕</button>
-        <h3 class="modal__title" data-i18n="buyModal.title">
-          Datos para tu pedido
-        </h3>
-        <p class="modal__subtitle" id="modalProductName"></p>
-        <form class="modal-form" id="buyForm">
-          <div class="form-group">
-            <label data-i18n="buyModal.name">Nombre completo</label>
-            <input type="text" id="buyName" placeholder="" required />
-          </div>
-          <div class="form-group">
-            <label data-i18n="buyModal.phone">WhatsApp</label>
-            <input
-              type="tel"
-              id="buyPhone"
-              placeholder="+52 951 000 0000"
-              required
-            />
-          </div>
-          <div class="form-group">
-            <label data-i18n="buyModal.email">Correo electrónico</label>
-            <input type="email" id="buyEmail" placeholder="" />
-          </div>
-          <div class="form-group">
-            <label data-i18n="buyModal.city">Ciudad / Estado</label>
-            <input type="text" id="buyCity" placeholder="" />
-          </div>
-          <div class="form-group">
-            <label data-i18n="buyModal.shipping">¿Requieres envío?</label>
-            <select id="buyShipping">
-              <option value="no" data-i18n="buyModal.shippingNo">
-                No, recogeré en taller
-              </option>
-              <option value="si" data-i18n="buyModal.shippingYes">
-                Sí, envío a domicilio
-              </option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label data-i18n="buyModal.note">Mensaje adicional</label>
-            <textarea id="buyNote" rows="3" placeholder=""></textarea>
-          </div>
-          <button
-            type="submit"
-            class="btn btn--gold"
-            style="width: 100%"
-            data-i18n="buyModal.submit"
-          >
-            Enviar pedido por WhatsApp
+        <!-- Controles -->
+        <div class="hero__controles">
+          <button type="button" class="hero__flecha" data-carrusel-prev aria-label="Diapositiva anterior">
+            <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
+
+          <div class="hero__puntos" role="tablist" aria-label="Seleccionar diapositiva">
+            <button type="button" class="hero__punto activo" data-carrusel-punto="0" role="tab" aria-selected="true" aria-label="Ir a la diapositiva 1"></button>
+            <button type="button" class="hero__punto" data-carrusel-punto="1" role="tab" aria-selected="false" aria-label="Ir a la diapositiva 2"></button>
+            <button type="button" class="hero__punto" data-carrusel-punto="2" role="tab" aria-selected="false" aria-label="Ir a la diapositiva 3"></button>
+          </div>
+
+          <button type="button" class="hero__flecha" data-carrusel-next aria-label="Siguiente diapositiva">
+            <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__scroll-indicador">
+        <span>Scroll</span>
+        <span class="hero__scroll-linea"></span>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FRANJA FILOSOFÍA (comunalidad)
+    ============================================ -->
+    <section class="franja-filosofia">
+      <div class="contenedor">
+        <p data-animar="subir" data-i18n="home.franjaFilosofia.texto">
+          Trabajamos desde la <strong>comunalidad</strong>: enseñar, compartir y contribuir.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================
+         NOSOTROS (resumen)
+    ============================================ -->
+    <section id="nosotros" class="seccion seccion--arena">
+      <div class="contenedor nosotros__grid">
+        <div class="nosotros__visual" data-animar="izquierda">
+          <img
+            src="/assets/img/nosotros-taller.jpg"
+            data-i18n-alt="home.nosotros.imgAlt"
+            alt="Artesano tallando una figura de madera en el taller"
+            loading="lazy"
+            width="800"
+            height="600"
+          />
+        </div>
+
+        <div class="nosotros__texto" data-animar="derecha">
+          <p class="eyebrow eyebrow-linea" data-i18n="home.nosotros.eyebrow">Nuestra historia</p>
+          <h2 class="seccion-titulo" data-i18n="home.nosotros.titulo">Treinta años dándole forma a la madera</h2>
+          <p data-i18n="home.nosotros.texto">
+            Hace tres décadas, el pueblo no era como hoy. El trabajo se concentraba en el campo y muy pocas familias
+            se dedicaban a la talla en madera. Aun así, decidimos rescatar una práctica ancestral: dar vida a las
+            tonas y los nahuales con nuestras propias manos.
+          </p>
+          <a href="/nosotros" class="boton boton--primario" data-i18n="home.nosotros.cta">Leer toda la historia</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor veta de madera -->
+    <div class="divisor-veta-wrap">
+      <svg class="divisor-veta" viewBox="0 0 1200 32" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,16 C100,2 200,30 300,16 C400,2 500,30 600,16 C700,2 800,30 900,16 C1000,2 1100,30 1200,16"
+              fill="none" stroke="currentColor" stroke-width="1.5" />
+      </svg>
+    </div>
+
+    <!-- ============================================
+         PROCESO (resumen, 4 pasos reales)
+    ============================================ -->
+    <section id="proceso" class="seccion seccion--blanco">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-encabezado--centrado" data-animar="subir">
+          <p class="eyebrow eyebrow-linea" data-i18n="home.proceso.eyebrow">Cómo lo hacemos</p>
+          <h2 class="seccion-titulo" data-i18n="home.proceso.titulo">Un oficio que no se apresura</h2>
+        </div>
+
+        <div class="proceso__lista">
+          <div class="proceso__paso" data-animar="subir" data-animar-retraso="1">
+            <span class="proceso__numero">01</span>
+            <h3 data-i18n="home.proceso.pasos.0.titulo">Selección de la madera</h3>
+            <p data-i18n="home.proceso.pasos.0.texto">Elegimos copal siguiendo prácticas de reforestación responsable.</p>
+          </div>
+
+          <div class="proceso__paso" data-animar="subir" data-animar-retraso="2">
+            <span class="proceso__numero">02</span>
+            <h3 data-i18n="home.proceso.pasos.1.titulo">Talla a mano</h3>
+            <p data-i18n="home.proceso.pasos.1.texto">Cada pieza se esculpe sin moldes, una por una, con cuchillo y machete.</p>
+          </div>
+
+          <div class="proceso__paso" data-animar="subir" data-animar-retraso="3">
+            <span class="proceso__numero">03</span>
+            <h3 data-i18n="home.proceso.pasos.2.titulo">Secado natural</h3>
+            <p data-i18n="home.proceso.pasos.2.texto">La madera reposa semanas antes de recibir color, para evitar grietas.</p>
+          </div>
+
+          <div class="proceso__paso" data-animar="subir" data-animar-retraso="4">
+            <span class="proceso__numero">04</span>
+            <h3 data-i18n="home.proceso.pasos.3.titulo">Pintura a punta de pincel</h3>
+            <p data-i18n="home.proceso.pasos.3.texto">Patrones zapotecos pintados a mano, línea por línea, sin plantillas.</p>
+          </div>
+        </div>
+
+        <div class="proceso__cta" data-animar="subir">
+          <a href="/proceso" class="boton boton--secundario" data-i18n="home.proceso.cta">Conoce el proceso completo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         GALERÍA (resumen)
+    ============================================ -->
+    <section id="galeria" class="seccion seccion--hueso">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-encabezado--centrado" data-animar="subir">
+          <p class="eyebrow eyebrow-linea" data-i18n="home.galeria.eyebrow">Nuestro trabajo</p>
+          <h2 class="seccion-titulo" data-i18n="home.galeria.titulo">Una mirada a la colección</h2>
+        </div>
+
+        <div class="galeria-grid">
+          <a href="/galeria" class="galeria-pieza" data-animar="subir" data-animar-retraso="1">
+            <img src="/assets/img/galeria-1.jpg" data-i18n-alt="home.galeria.piezas.0.imgAlt" alt="Alebrije de la colección Guardianes" loading="lazy" width="400" height="533" />
+            <span class="galeria-pieza__etiqueta" data-i18n="home.galeria.piezas.0.titulo">Guardianes</span>
+          </a>
+          <a href="/galeria" class="galeria-pieza" data-animar="subir" data-animar-retraso="2">
+            <img src="/assets/img/galeria-2.jpg" data-i18n-alt="home.galeria.piezas.1.imgAlt" alt="Alebrije de la colección Hermanos de la Tierra" loading="lazy" width="400" height="533" />
+            <span class="galeria-pieza__etiqueta" data-i18n="home.galeria.piezas.1.titulo">Hermanos de la Tierra</span>
+          </a>
+          <a href="/galeria" class="galeria-pieza" data-animar="subir" data-animar-retraso="3">
+            <img src="/assets/img/galeria-3.jpg" data-i18n-alt="home.galeria.piezas.2.imgAlt" alt="Alebrije de la colección Nómadas" loading="lazy" width="400" height="533" />
+            <span class="galeria-pieza__etiqueta" data-i18n="home.galeria.piezas.2.titulo">Nómadas</span>
+          </a>
+          <a href="/galeria" class="galeria-pieza" data-animar="subir" data-animar-retraso="4">
+            <img src="/assets/img/galeria-4.jpg" data-i18n-alt="home.galeria.piezas.3.imgAlt" alt="Alebrije de la colección Jaguares" loading="lazy" width="400" height="533" />
+            <span class="galeria-pieza__etiqueta" data-i18n="home.galeria.piezas.3.titulo">Jaguares</span>
+          </a>
+        </div>
+
+        <div class="galeria__cta" data-animar="subir">
+          <a href="/galeria" class="boton boton--primario" data-i18n="home.galeria.cta">Ver galería completa</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         EXPERIENCIAS (resumen)
+    ============================================ -->
+    <section id="experiencias" class="seccion seccion--arena">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-encabezado--centrado" data-animar="subir">
+          <p class="eyebrow eyebrow-linea" data-i18n="home.experiencias.eyebrow">Vívelo en persona</p>
+          <h2 class="seccion-titulo" data-i18n="home.experiencias.titulo">Te abrimos las puertas del taller</h2>
+        </div>
+
+        <div class="experiencias__grid">
+          <div class="experiencia-tarjeta transicion-elevar" data-animar="subir" data-animar-retraso="1">
+            <h3 data-i18n="home.experiencias.tarjetas.0.titulo">Visita guiada</h3>
+            <p data-i18n="home.experiencias.tarjetas.0.texto">Conoce el proceso completo de cerca, de la madera a la pieza terminada.</p>
+          </div>
+          <div class="experiencia-tarjeta transicion-elevar" data-animar="subir" data-animar-retraso="2">
+            <h3 data-i18n="home.experiencias.tarjetas.1.titulo">Talleres</h3>
+            <p data-i18n="home.experiencias.tarjetas.1.texto">Talla y pinta tu propia figura bajo la guía de nuestros artesanos.</p>
+          </div>
+          <div class="experiencia-tarjeta transicion-elevar" data-animar="subir" data-animar-retraso="3">
+            <h3 data-i18n="home.experiencias.tarjetas.2.titulo">Estadías y residencias</h3>
+            <p data-i18n="home.experiencias.tarjetas.2.texto">Vive el oficio a profundidad, varios días dentro de la comunidad.</p>
+          </div>
+        </div>
+
+        <div class="experiencias__cta" data-animar="subir">
+          <a href="/experiencias" class="boton boton--secundario" data-i18n="home.experiencias.cta">Conoce todas las experiencias</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         UBICACIÓN
+    ============================================ -->
+    <section id="contacto" class="seccion seccion--blanco">
+      <div class="contenedor ubicacion__grid">
+        <div class="ubicacion__panel" data-animar="izquierda">
+          <p class="eyebrow eyebrow-linea" data-i18n="home.ubicacion.eyebrow">Visítanos</p>
+          <h2 class="seccion-titulo" data-i18n="home.ubicacion.titulo">Te esperamos los 365 días del año</h2>
+
+          <div style="margin-top: var(--space-lg);">
+            <div class="ubicacion__dato">
+              <span class="ubicacion__dato-label" data-i18n="home.ubicacion.direccionLabel">Dirección</span>
+              <span class="ubicacion__dato-valor">Calle [Nombre] #0, [Pueblo], Oaxaca, México</span>
+            </div>
+            <div class="ubicacion__dato">
+              <span class="ubicacion__dato-label" data-i18n="home.ubicacion.horarioLabel">Horario</span>
+              <span class="ubicacion__dato-valor">Lunes – Domingo · 9:00 am – 6:00 pm</span>
+            </div>
+            <div class="ubicacion__dato">
+              <span class="ubicacion__dato-label" data-i18n="home.ubicacion.telefonoLabel">Teléfono</span>
+              <span class="ubicacion__dato-valor">951 000 00 00</span>
+            </div>
+          </div>
+
+          <a href="#" target="_blank" rel="noopener" class="boton boton--sobre-oscuro" data-i18n="home.ubicacion.ctaMapa">
+            Cómo llegar
+          </a>
+        </div>
+
+        <div class="ubicacion__mapa" data-animar="derecha">
+          <iframe
+            title="Ubicación del taller"
+            src="https://www.google.com/maps?q=Oaxaca,Mexico&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         NEWSLETTER
+    ============================================ -->
+    <section class="seccion newsletter">
+      <div class="contenedor newsletter__caja" data-animar="subir">
+        <div>
+          <h2 class="seccion-titulo" style="font-size: var(--fs-display-sm);" data-i18n="home.newsletter.titulo">
+            Recibe noticias del taller
+          </h2>
+          <p data-i18n="home.newsletter.texto">Nuevas colecciones, exposiciones y eventos, directo a tu correo.</p>
+        </div>
+
+        <form class="newsletter__form" data-newsletter-form>
+          <label class="solo-lectura-pantalla" for="newsletter-nombre">Nombre</label>
+          <input type="text" id="newsletter-nombre" name="nombre" data-i18n-placeholder="home.newsletter.placeholderNombre" placeholder="Tu nombre" required />
+
+          <label class="solo-lectura-pantalla" for="newsletter-email">Correo electrónico</label>
+          <input type="email" id="newsletter-email" name="email" data-i18n-placeholder="home.newsletter.placeholderEmail" placeholder="Tu correo electrónico" required />
+
+          <button type="submit" class="boton boton--primario" data-i18n="home.newsletter.boton">Suscribirme</button>
         </form>
-      </div>
-    </div>
 
-    <div class="cart-overlay" id="cartOverlay">
-      <div class="cart-drawer" id="cartDrawer">
-        <div class="cart-drawer__header">
-          <h3 data-i18n="cart.title">Tu carrito</h3>
-          <button id="closeCart">✕</button>
-        </div>
-        <div class="cart-drawer__items" id="cartItems">
-          <p class="cart-empty" data-i18n="cart.empty">Tu carrito está vacío</p>
-        </div>
-        <div class="cart-drawer__footer" id="cartFooter" style="display: none">
-          <div class="cart-total">
-            <span data-i18n="cart.total">Total:</span>
-            <span id="cartTotal">$0 MXN</span>
+        <p class="newsletter__confirmacion" data-i18n="home.newsletter.confirmacion">¡Gracias por suscribirte!</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================
+       FOOTER
+  ============================================ -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grid">
+        <div>
+          <img src="/assets/img/logo.png" alt="Taller [Nombre]" class="footer__logo-img" />
+          <p class="footer__descripcion" data-i18n="footer.descripcion">
+            Talla en madera y arte popular zapoteco, hecho a mano en Oaxaca, México.
+          </p>
+          <div class="footer__redes">
+            <a href="#" class="footer__red" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__red" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__red" aria-label="TikTok">TT</a>
           </div>
-          <button
-            class="btn btn--gold"
-            id="checkoutBtn"
-            style="width: 100%"
-            data-i18n="cart.checkout"
-          >
-            Comprar por WhatsApp
-          </button>
+        </div>
+
+        <div>
+          <p class="footer__columna-titulo" data-i18n="footer.columnaExplorar">Explorar</p>
+          <ul class="footer__lista">
+            <li><a href="/nosotros" data-i18n="nav.nosotros">Nosotros</a></li>
+            <li><a href="/proceso" data-i18n="nav.proceso">El Proceso</a></li>
+            <li><a href="/galeria" data-i18n="nav.galeria">Galería</a></li>
+            <li><a href="/experiencias" data-i18n="nav.experiencias">Experiencias</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer__columna-titulo" data-i18n="footer.columnaContacto">Contacto</p>
+          <ul class="footer__lista">
+            <li>951 000 00 00</li>
+            <li>contacto@nombredeltaller.com</li>
+            <li>[Pueblo], Oaxaca, México</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__pie">
+        <p>&copy; 2026 Taller [Nombre]. <span data-i18n="footer.derechos">Todos los derechos reservados.</span></p>
+        <div class="footer__pie-links">
+          <a href="/aviso-de-privacidad" data-i18n="footer.avisoPrivacidad">Aviso de privacidad</a>
+          <a href="/preguntas-frecuentes" data-i18n="footer.preguntasFrecuentes">Preguntas frecuentes</a>
         </div>
       </div>
     </div>
+  </footer>
 
-    <!-- Idiomas -->
-    <script src="locales/es.js"></script>
-    <script src="locales/en.js"></script>
+  <!-- ============================================
+       WHATSAPP FLOTANTE
+  ============================================ -->
+  <div class="whatsapp-flotante">
+    <span class="whatsapp-flotante__tooltip" data-i18n="whatsapp.tooltip">¿Tienes dudas? Escríbenos</span>
+    <a
+      href="#"
+      target="_blank"
+      rel="noopener"
+      class="whatsapp-flotante__burbuja"
+      data-whatsapp-link
+      data-i18n-aria="whatsapp.ariaLabel"
+      aria-label="Escríbenos por WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 0C7.16 0 0 7.16 0 16c0 2.82.74 5.46 2.03 7.76L0 32l8.48-2.22C10.7 30.97 13.28 31.6 16 31.6 24.84 31.6 32 24.44 32 15.6 32 7.16 24.84 0 16 0zm0 28.9c-2.42 0-4.7-.65-6.66-1.78l-.48-.28-4.96 1.3 1.32-4.84-.31-.5A12.86 12.86 0 0 1 3.1 16c0-7.1 5.8-12.9 12.9-12.9S28.9 8.9 28.9 16 23.1 28.9 16 28.9zm7.07-9.66c-.39-.2-2.3-1.13-2.66-1.26-.36-.13-.62-.2-.88.2-.26.39-1 1.26-1.23 1.52-.23.26-.45.29-.84.1-.39-.2-1.63-.6-3.1-1.92-1.15-1.02-1.92-2.29-2.15-2.68-.23-.39-.02-.6.17-.8.2-.2.39-.45.59-.68.2-.23.26-.39.39-.65.13-.26.07-.49-.07-.68-.13-.2-.55-1.32-.76-1.81-.2-.49-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.16 0-.43.06-.66.32-.23.26-.88.86-.88 2.1s.9 2.43 1.03 2.6c.13.16 1.79 2.73 4.34 3.72 2.55.99 2.55.66 3.01.62.46-.04 1.49-.61 1.7-1.2.2-.59.2-1.1.14-1.2-.07-.1-.2-.16-.39-.26z" />
+      </svg>
+    </a>
+  </div>
 
-    <!-- Datos -->
-    <script src="data.js"></script>
-
-    <!-- Main -->
-    <script src="main.js"></script>
-  </body>
+  <!-- ============================================
+       SCRIPTS (orden importa: constants -> i18n dict -> i18n -> main)
+  ============================================ -->
+  <script src="/assets/js/constants.js"></script>
+  <script src="/assets/js/es.js"></script>
+  <script src="/assets/js/en.js"></script>
+  <script src="/assets/js/i18n.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
 </html>

@@ -1,0 +1,90 @@
+/* ─────────────────────────────────────────────
+   animaciones.css
+   Transiciones de entrada activadas por scroll (vía IntersectionObserver
+   en main.js, que agrega la clase .en-vista).
+   El movimiento es sutil: opacidad + desplazamiento corto, nunca rebote
+   ni rotación — coherente con el ritmo pausado del oficio artesanal.
+───────────────────────────────────────────── */
+
+[data-animar] {
+  opacity: 0;
+  transition: opacity var(--duracion-lenta) var(--ease-suave),
+    transform var(--duracion-lenta) var(--ease-suave);
+  will-change: opacity, transform;
+}
+
+[data-animar].en-vista {
+  opacity: 1;
+  transform: none !important;
+}
+
+[data-animar="subir"] {
+  transform: translateY(28px);
+}
+
+[data-animar="aparecer"] {
+  transform: none;
+}
+
+[data-animar="izquierda"] {
+  transform: translateX(-32px);
+}
+
+[data-animar="derecha"] {
+  transform: translateX(32px);
+}
+
+[data-animar="escala"] {
+  transform: scale(0.96);
+}
+
+/* Retraso escalonado para grupos (cards, pasos, piezas de galería) */
+[data-animar-retraso="1"] { transition-delay: 0.08s; }
+[data-animar-retraso="2"] { transition-delay: 0.16s; }
+[data-animar-retraso="3"] { transition-delay: 0.24s; }
+[data-animar-retraso="4"] { transition-delay: 0.32s; }
+[data-animar-retraso="5"] { transition-delay: 0.4s; }
+[data-animar-retraso="6"] { transition-delay: 0.48s; }
+
+/* Línea que se "dibuja" bajo títulos de sección al entrar en vista */
+.eyebrow-linea {
+  position: relative;
+}
+
+.eyebrow-linea::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  height: 2px;
+  width: 0;
+  background-color: var(--color-oxido);
+  transition: width 0.7s var(--ease-suave) 0.15s;
+}
+
+[data-animar].en-vista .eyebrow-linea::after {
+  width: 64px;
+}
+
+/* Hover suave en tarjetas */
+.transicion-elevar {
+  transition: transform var(--duracion-rapida) var(--ease-suave),
+    box-shadow var(--duracion-rapida) var(--ease-suave);
+}
+
+.transicion-elevar:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-fuerte);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-animar] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .eyebrow-linea::after {
+    transition: none;
+    width: 64px;
+  }
+}

@@ -1,0 +1,82 @@
+/* ─────────────────────────────────────────────
+   tokens.css
+   Variables de diseño centrales. Todo color, fuente,
+   espaciado y sombra usado en el sitio vive aquí.
+───────────────────────────────────────────── */
+
+:root {
+  /* ===== COLOR — paleta tierra del taller ===== */
+  --color-cacao: #7a695d;       /* texto fuerte, fondos oscuros */
+  --color-cacao-oscuro: #5e5048; /* variante para hover/contraste */
+  --color-barro: #ae9c8f;       /* acentos secundarios, bordes */
+  --color-arena: #e5d2c4;       /* fondo de sección alterna */
+  --color-hueso: #f2e8e1;       /* fondo principal claro */
+  --color-blanco: #ffffff;
+
+  /* Acento "vida" — rojo óxido, inspirado en barro y cochinilla oaxaqueña.
+     Uso deliberadamente restringido: subrayados, WhatsApp, micro-detalles. */
+  --color-oxido: #9a4a3a;
+  --color-oxido-oscuro: #7d3b2e;
+
+  /* Texto */
+  --texto-principal: var(--color-cacao-oscuro);
+  --texto-sobre-oscuro: var(--color-hueso);
+  --texto-suave: #8a7c70;
+
+  /* ===== TIPOGRAFÍA ===== */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-cuerpo: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --font-caption: "JetBrains Mono", "Courier New", monospace;
+
+  --tracking-eyebrow: 0.18em;
+
+  /* Escala tipográfica fluida (clamp: mínimo, preferido en vw, máximo) */
+  --fs-display-xl: clamp(2.75rem, 6vw, 5.5rem);
+  --fs-display-lg: clamp(2.2rem, 4.5vw, 3.75rem);
+  --fs-display-md: clamp(1.75rem, 3vw, 2.5rem);
+  --fs-display-sm: clamp(1.35rem, 2vw, 1.75rem);
+  --fs-cuerpo-lg: clamp(1.05rem, 1.3vw, 1.25rem);
+  --fs-cuerpo-md: 1rem;
+  --fs-cuerpo-sm: 0.875rem;
+  --fs-eyebrow: 0.8rem;
+
+  /* ===== ESPACIADO ===== */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  --seccion-padding-y: clamp(4rem, 9vw, 8rem);
+  --contenedor-max: 1240px;
+  --contenedor-padding-x: clamp(1.25rem, 5vw, 3rem);
+
+  /* ===== BORDES / SOMBRAS ===== */
+  --radio-sm: 4px;
+  --radio-md: 10px;
+  --radio-lg: 24px;
+
+  --sombra-suave: 0 8px 30px -10px rgba(58, 46, 38, 0.25);
+  --sombra-fuerte: 0 20px 60px -15px rgba(58, 46, 38, 0.35);
+
+  /* ===== TRANSICIONES ===== */
+  --ease-suave: cubic-bezier(0.22, 1, 0.36, 1);
+  --duracion-rapida: 0.25s;
+  --duracion-media: 0.6s;
+  --duracion-lenta: 0.9s;
+
+  /* ===== Z-INDEX ===== */
+  --z-header: 100;
+  --z-whatsapp: 90;
+  --z-overlay: 200;
+}
+
+/* Reducción de movimiento: respetar preferencia del sistema */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duracion-rapida: 0.01ms;
+    --duracion-media: 0.01ms;
+    --duracion-lenta: 0.01ms;
+  }
+}
