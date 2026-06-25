@@ -20,7 +20,7 @@
   height: 58px;
   border-radius: 50%;
   background-color: #25d366;
-  box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.55);
+  box-shadow: 0 6px 16px -4px rgba(37, 211, 102, 0.4);
   transition: transform var(--duracion-rapida) var(--ease-suave),
     box-shadow var(--duracion-rapida) var(--ease-suave);
   animation: whatsapp-latido 2.8s ease-in-out infinite;
@@ -64,8 +64,8 @@
 }
 
 @keyframes whatsapp-latido {
-  0%, 100% { box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.55); }
-  50% { box-shadow: 0 10px 38px -6px rgba(37, 211, 102, 0.8); }
+  0%, 100% { box-shadow: 0 6px 16px -4px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 6px 20px -3px rgba(37, 211, 102, 0.55); }
 }
 
 @media (prefers-reduced-motion: reduce) {

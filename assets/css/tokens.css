@@ -5,23 +5,45 @@
 ───────────────────────────────────────────── */
 
 :root {
-  /* ===== COLOR — paleta tierra del taller ===== */
-  --color-cacao: #7a695d;       /* texto fuerte, fondos oscuros */
-  --color-cacao-oscuro: #5e5048; /* variante para hover/contraste */
-  --color-barro: #ae9c8f;       /* acentos secundarios, bordes */
-  --color-arena: #e5d2c4;       /* fondo de sección alterna */
-  --color-hueso: #f2e8e1;       /* fondo principal claro */
+  /* ===== COLOR — paleta de otoño del cliente =====
+     Extraída directamente de la imagen de referencia (hojas de otoño).
+     Mantenemos los mismos NOMBRES de variable que la paleta anterior
+     para que el resto de los archivos CSS no necesite tocarse: el cambio
+     de identidad se propaga solo. */
+  --color-cacao: #5a1903;        /* café oscuro — texto fuerte, footer */
+  --color-cacao-oscuro: #431102; /* variante aún más oscura, hover/footer */
+  --color-barro: #e86531;        /* naranja claro — ahora protagonista: fondos alternos, acentos grandes */
+  --color-arena: #f7e0cf;        /* tinte muy suave del naranja claro (#e86531), SOLO para fondo de sección, casi blanco */
+  --color-hueso: #fdf8f4;        /* casi blanco con calidez — fondo principal */
   --color-blanco: #ffffff;
 
-  /* Acento "vida" — rojo óxido, inspirado en barro y cochinilla oaxaqueña.
+  /* Acento "vida" — rojo coral del swatch original.
      Uso deliberadamente restringido: subrayados, WhatsApp, micro-detalles. */
-  --color-oxido: #9a4a3a;
-  --color-oxido-oscuro: #7d3b2e;
+  --color-oxido: #e8412f;
+  --color-oxido-oscuro: #c92f1f;
+
+  /* Verde olivo del cliente — reservado para botones primarios y
+     acentos puntuales, nunca como fondo de sección grande. */
+  --color-verde: #374001;
+  --color-verde-oscuro: #272d01;
+
+  /* Naranja mostaza — ahora color de acento PROTAGONISTA (eyebrows,
+     líneas decorativas, subrayados, hovers). El rojo coral pasa a
+     un papel secundario, solo para micro-detalles puntuales. */
+  --color-mostaza: #e88005;
+  --color-mostaza-oscuro: #c06d04;
+
+  /* ===== DEGRADADOS ===== */
+  --degradado-boton: linear-gradient(135deg, var(--color-verde) 0%, var(--color-verde-oscuro) 100%);
+  --degradado-boton-hover: linear-gradient(135deg, var(--color-verde-oscuro) 0%, #1c2001 100%);
+  --degradado-acento: linear-gradient(90deg, var(--color-mostaza) 0%, var(--color-barro) 55%, var(--color-oxido) 100%);
+  --degradado-mancha: radial-gradient(circle at 40% 40%, rgba(232, 101, 49, 0.4), rgba(232, 128, 5, 0.2) 55%, transparent 75%);
+  --degradado-borde-header: linear-gradient(90deg, var(--color-mostaza), var(--color-barro), var(--color-oxido));
 
   /* Texto */
-  --texto-principal: var(--color-cacao-oscuro);
+  --texto-principal: var(--color-cacao);
   --texto-sobre-oscuro: var(--color-hueso);
-  --texto-suave: #8a7c70;
+  --texto-suave: #8a5a3f;
 
   /* ===== TIPOGRAFÍA ===== */
   --font-display: "Fraunces", Georgia, serif;
@@ -57,8 +79,8 @@
   --radio-md: 10px;
   --radio-lg: 24px;
 
-  --sombra-suave: 0 8px 30px -10px rgba(58, 46, 38, 0.25);
-  --sombra-fuerte: 0 20px 60px -15px rgba(58, 46, 38, 0.35);
+  --sombra-suave: 0 8px 30px -10px rgba(67, 17, 2, 0.25);
+  --sombra-fuerte: 0 20px 60px -15px rgba(67, 17, 2, 0.35);
 
   /* ===== TRANSICIONES ===== */
   --ease-suave: cubic-bezier(0.22, 1, 0.36, 1);

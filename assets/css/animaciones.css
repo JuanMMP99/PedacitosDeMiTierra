@@ -58,7 +58,7 @@
   bottom: -10px;
   height: 2px;
   width: 0;
-  background-color: var(--color-oxido);
+  background: var(--degradado-acento);
   transition: width 0.7s var(--ease-suave) 0.15s;
 }
 

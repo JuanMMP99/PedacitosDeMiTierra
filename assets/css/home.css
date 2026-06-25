@@ -23,7 +23,7 @@
   width: 60vw;
   max-width: 720px;
   aspect-ratio: 1;
-  background: radial-gradient(circle at 40% 40%, rgba(174, 156, 143, 0.45), transparent 70%);
+  background: var(--degradado-mancha);
   filter: blur(40px);
   z-index: 1;
   pointer-events: none;
@@ -32,14 +32,26 @@
 .hero__carrusel {
   position: relative;
   width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 920px) {
+  .hero__carrusel {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-xl);
+  }
 }
 
 .hero__slides {
   position: relative;
   display: grid;
+  grid-column: 1 / -1; /* ocupa ambas columnas del carrusel */
 }
 
-/* Cada slide ocupa la misma celda; se cruzan con fade */
+/* Cada slide ocupa la misma celda; se cruzan con fade.
+   Mantiene su propio grid interno de texto/imagen, independiente
+   del grid exterior del carrusel (que solo existe para anclar los controles). */
 .hero__slide {
   grid-area: 1 / 1;
   display: grid;
@@ -114,16 +126,15 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 60%, rgba(94, 80, 72, 0.35) 100%);
+  background: linear-gradient(180deg, transparent 60%, rgba(67, 17, 2, 0.35) 100%);
 }
 
 /* ===== CONTROLES DEL CARRUSEL ===== */
 
 .hero__controles {
-  position: absolute;
-  bottom: var(--space-lg);
-  left: 0;
-  right: 0;
+  position: relative;
+  margin-top: var(--space-lg);
+  grid-column: 1 / -1;
   z-index: 3;
   display: flex;
   align-items: center;
@@ -133,10 +144,17 @@
 
 @media (min-width: 920px) {
   .hero__controles {
-    justify-content: flex-start;
-    left: var(--contenedor-padding-x);
-    right: auto;
+    /* Se ancla a la MISMA columna donde cae la imagen del slide (columna 2
+       del grid exterior de .hero__carrusel), así su posición siempre
+       coincide con la foto sin importar el ancho de pantalla. */
+    grid-column: 2 / 3;
+    justify-self: center;
+    align-self: end;
+    position: absolute;
     bottom: var(--space-xl);
+    left: 0;
+    right: 0;
+    margin-top: 0;
   }
 }
 
@@ -274,8 +292,8 @@
   background-color: var(--color-blanco);
   padding-block: var(--space-xl);
   text-align: center;
-  border-top: 1px solid rgba(174, 156, 143, 0.3);
-  border-bottom: 1px solid rgba(174, 156, 143, 0.3);
+  border-top: 1px solid rgba(232, 101, 49, 0.3);
+  border-bottom: 1px solid rgba(232, 101, 49, 0.3);
 }
 
 .franja-filosofia p {
@@ -289,7 +307,7 @@
 }
 
 .franja-filosofia strong {
-  color: var(--color-oxido);
+  color: var(--color-barro);
   font-style: italic;
   font-weight: 600;
 }
@@ -369,7 +387,7 @@
 .proceso__numero {
   font-family: var(--font-caption);
   font-size: 0.85rem;
-  color: var(--color-oxido);
+  color: var(--color-barro);
   letter-spacing: 0.05em;
 }
 
@@ -427,7 +445,7 @@
   bottom: 0;
   width: 100%;
   padding: var(--space-sm);
-  background: linear-gradient(180deg, transparent, rgba(58, 46, 38, 0.75));
+  background: linear-gradient(180deg, transparent, rgba(67, 17, 2, 0.75));
   color: var(--color-hueso);
   font-family: var(--font-display);
   font-size: 1rem;
@@ -457,7 +475,7 @@
   background-color: var(--color-blanco);
   border-radius: var(--radio-lg);
   padding: var(--space-lg);
-  border: 1px solid rgba(174, 156, 143, 0.35);
+  border: 1px solid rgba(232, 101, 49, 0.35);
 }
 
 .experiencia-tarjeta::before {
@@ -465,7 +483,7 @@
   display: block;
   width: 36px;
   height: 2px;
-  background-color: var(--color-oxido);
+  background: var(--degradado-acento);
   margin-bottom: var(--space-sm);
 }
 
@@ -576,7 +594,7 @@
   font-size: 1rem;
   padding: 0.85em 1.1em;
   border-radius: var(--radio-md);
-  border: 1px solid rgba(122, 105, 93, 0.3);
+  border: 1px solid rgba(90, 25, 3, 0.3);
   background-color: var(--color-blanco);
   color: var(--texto-principal);
 }
