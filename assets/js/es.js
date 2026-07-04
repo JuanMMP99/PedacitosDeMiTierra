@@ -13,6 +13,7 @@ window.I18N_ES = {
     experiencias: "Experiencias",
     tienda: "Tienda",
     contacto: "Contacto",
+    visitanos: "Visítanos",
   },
 
   home: {

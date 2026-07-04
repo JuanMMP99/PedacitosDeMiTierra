@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Visítanos | Taller [Nombre] — Alebrijes en Oaxaca</title>
+  <meta name="description" content="Agenda tu visita al taller. Recorridos guiados, galería de alebrijes y taller de pintura en [Pueblo], Oaxaca. Abierto los 365 días del año." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nombredeltaller.com/visitanos" />
+
+  <!-- Alternates hreflang -->
+  <link rel="alternate" hreflang="es" href="https://www.nombredeltaller.com/visitanos" />
+  <link rel="alternate" hreflang="en" href="https://www.nombredeltaller.com/en/visitanos" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Visítanos | Taller [Nombre]" />
+  <meta property="og:description" content="Agenda tu visita. Recorridos, galería y taller de pintura en Oaxaca." />
+  <meta property="og:image"       content="https://www.nombredeltaller.com/assets/img/og-visitanos.jpg" />
+  <meta property="og:url"         content="https://www.nombredeltaller.com/visitanos" />
+  <meta property="og:locale"      content="es_MX" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristAttraction",
+    "name": "Taller [Nombre]",
+    "description": "Taller artesanal de alebrijes y talla en madera de copal en Oaxaca, México.",
+    "url": "https://www.nombredeltaller.com/visitanos",
+    "image": "https://www.nombredeltaller.com/assets/img/og-visitanos.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle [Nombre] #0",
+      "addressLocality": "[Pueblo]",
+      "addressRegion": "Oaxaca",
+      "postalCode": "71000",
+      "addressCountry": "MX"
+    },
+    "openingHours": "Mo-Su 09:00-18:00",
+    "telephone": "+52-951-000-0000"
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="/assets/css/tokens.css" />
+  <link rel="stylesheet" href="/assets/css/base.css" />
+  <link rel="stylesheet" href="/assets/css/animaciones.css" />
+  <link rel="stylesheet" href="/assets/css/header.css" />
+  <link rel="stylesheet" href="/assets/css/footer.css" />
+  <link rel="stylesheet" href="/assets/css/whatsapp.css" />
+  <link rel="stylesheet" href="/assets/css/visitanos.css" />
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER (mismo que index.html)
+  ============================== -->
+  <header class="header">
+    <div class="contenedor header__interior">
+      <a href="/" class="header__logo">
+        <img src="/assets/img/logo.png" alt="Taller [Nombre]" class="header__logo-img" />
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <a href="/"            class="header__nav-link" data-i18n="nav.inicio">Inicio</a>
+        <a href="/nosotros"    class="header__nav-link" data-i18n="nav.nosotros">Nosotros</a>
+        <a href="/proceso"     class="header__nav-link" data-i18n="nav.proceso">El Proceso</a>
+        <a href="/galeria"     class="header__nav-link" data-i18n="nav.galeria">Galería</a>
+        <a href="/experiencias"class="header__nav-link" data-i18n="nav.experiencias">Experiencias</a>
+        <a href="/contacto"    class="header__nav-link" data-i18n="nav.contacto">Contacto</a>
+        <a href="/visitanos"   class="header__nav-link activo" data-i18n="nav.visitanos">Visítanos</a>
+      </nav>
+
+      <div class="header__acciones">
+        <div class="selector-idioma" role="group" aria-label="Selector de idioma">
+          <button type="button" data-idioma-switch="es">ES</button>
+          <span class="separador">/</span>
+          <button type="button" data-idioma-switch="en">EN</button>
+        </div>
+        <button class="boton-menu-movil" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <nav class="menu-movil" aria-label="Navegación móvil">
+    <a href="/"            class="menu-movil__link" data-i18n="nav.inicio">Inicio</a>
+    <a href="/nosotros"    class="menu-movil__link" data-i18n="nav.nosotros">Nosotros</a>
+    <a href="/proceso"     class="menu-movil__link" data-i18n="nav.proceso">El Proceso</a>
+    <a href="/galeria"     class="menu-movil__link" data-i18n="nav.galeria">Galería</a>
+    <a href="/experiencias"class="menu-movil__link" data-i18n="nav.experiencias">Experiencias</a>
+    <a href="/visitanos"   class="menu-movil__link" data-i18n="nav.visitanos">Visítanos</a>
+    <a href="/contacto"    class="menu-movil__link" data-i18n="nav.contacto">Contacto</a>
+  </nav>
+
+  <main>
+
+    <!-- ==============================
+         1. HERO DE SECCIÓN
+    ============================== -->
+    <section class="visitanos-hero" data-animar="aparecer">
+      <div class="visitanos-hero__imagen">
+        <img src="/assets/img/visitanos-hero.jpg" alt="Vista interior del taller artesanal" loading="eager" />
+      </div>
+      <div class="visitanos-hero__overlay"></div>
+
+      <div class="contenedor visitanos-hero__contenido">
+        <p class="eyebrow" data-animar="subir">— Visítanos</p>
+        <h1 class="visitanos-hero__titulo" data-animar="subir" data-animar-retraso="1">
+          El taller te espera,<br /><span>¿cuándo vienes?</span>
+        </h1>
+        <p class="visitanos-hero__subtitulo" data-animar="subir" data-animar-retraso="2">
+          A 40 minutos de la ciudad de Oaxaca, en el corazón de San Martín Tilcajete,
+          puedes vivir de cerca el arte que ha dado vuelta al mundo.
+          Abierto los 365 días del año.
+        </p>
+        <div class="visitanos-hero__acciones" data-animar="subir" data-animar-retraso="3">
+          <a href="#formulario-reservacion" class="boton boton--primario">Agendar visita</a>
+          <a href="#experiencias-detalle"   class="boton boton--secundario" style="color:var(--color-blanco); border-color:rgba(253,248,244,0.5);">Ver experiencias</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         2. INFO RÁPIDA (chips)
+    ============================== -->
+    <section class="info-rapida">
+      <div class="contenedor">
+        <div class="info-rapida__grid">
+          <div class="info-rapida__item" data-animar="subir" data-animar-retraso="1">
+            <div class="info-rapida__texto">
+              <strong>Horario</strong>
+              <span>Lun – Dom · 9:00 am – 6:00 pm</span>
+            </div>
+          </div>
+          <div class="info-rapida__item" data-animar="subir" data-animar-retraso="2">
+            <span class="info-rapida__icono"></span>
+            <div class="info-rapida__texto">
+              <strong>Ubicación</strong>
+              <span>[Pueblo], Oaxaca, México</span>
+            </div>
+          </div>
+          <div class="info-rapida__item" data-animar="subir" data-animar-retraso="3">
+            <span class="info-rapida__icono"></span>
+            <div class="info-rapida__texto">
+              <strong>Reservación</strong>
+              <span>Con 2 días de anticipación</span>
+            </div>
+          </div>
+          <div class="info-rapida__item" data-animar="subir" data-animar-retraso="4">
+            <span class="info-rapida__icono"></span>
+            <div class="info-rapida__texto">
+              <strong>Grupos</strong>
+              <span>Individuales, familias y grupos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         3. EXPERIENCIAS DETALLADAS
+    ============================== -->
+    <section id="experiencias-detalle" class="seccion seccion--hueso">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-encabezado--centrado" data-animar="subir">
+          <p class="eyebrow eyebrow-linea">Elige tu experiencia</p>
+          <h2 class="seccion-titulo">¿Qué quieres hacer en el taller?</h2>
+          <p style="color:var(--texto-suave); margin-top:var(--space-sm); max-width:540px; margin-inline:auto;">
+            Haz click en la que más te llame — se pre-seleccionará automáticamente en el formulario de reservación.
+          </p>
+        </div>
+
+        <div class="experiencias-grid">
+
+          <!-- Tarjeta 1: Recorrido con explicación -->
+          <article
+            class="experiencia-card"
+            data-experiencia-id="explicacion"
+            data-animar="subir" data-animar-retraso="1"
+            aria-label="Seleccionar: Recorrido con explicación"
+          >
+            <div class="experiencia-card__foto">
+              <img src="/assets/img/exp-explicacion.jpg" alt="Artesano explicando el proceso de talla en el taller" loading="lazy" />
+            </div>
+            <div class="experiencia-card__cuerpo">
+              <div class="experiencia-card__icono"></div>
+              <h3 class="experiencia-card__titulo">Recorrido con explicación</h3>
+              <p class="experiencia-card__descripcion">
+                Un artesano te guiará por todo el proceso: desde la selección del copal hasta la última pincelada.
+              </p>
+              <div class="experiencia-card__duracion">⏱ Aprox. 1.5 horas</div>
+              <ul class="experiencia-card__incluye">
+                <li>Recorrido guiado por el taller</li>
+                <li>Explicación del proceso de talla y pintura</li>
+                <li>Espacio para preguntas</li>
+                <li>Foto grupal con el artesano</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Solo ver las piezas -->
+          <article
+            class="experiencia-card"
+            data-experiencia-id="solo_ver"
+            data-animar="subir" data-animar-retraso="2"
+            aria-label="Seleccionar: Solo ver las piezas"
+          >
+            <div class="experiencia-card__foto">
+              <img src="/assets/img/exp-galeria.jpg" alt="Galería de piezas de alebrije en el taller" loading="lazy" />
+            </div>
+            <div class="experiencia-card__cuerpo">
+              <div class="experiencia-card__icono"></div>
+              <h3 class="experiencia-card__titulo">Solo ver las piezas</h3>
+              <p class="experiencia-card__descripcion">
+                Recorre a tu propio ritmo nuestra galería y showroom. Contempla las colecciones y llévate la que más te llame.
+              </p>
+              <div class="experiencia-card__duracion">⏱ A tu ritmo</div>
+              <ul class="experiencia-card__incluye">
+                <li>Acceso libre a la galería</li>
+                <li>Atención personalizada si la deseas</li>
+                <li>Posibilidad de compra directa</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Pinta tu alebrije -->
+          <article
+            class="experiencia-card"
+            data-experiencia-id="pinta_alebrije"
+            data-animar="subir" data-animar-retraso="3"
+            aria-label="Seleccionar: Pinta tu alebrije"
+          >
+            <div class="experiencia-card__foto">
+              <img src="/assets/img/exp-pinta.jpg" alt="Persona pintando un alebrije guiada por un artesano" loading="lazy" />
+            </div>
+            <div class="experiencia-card__cuerpo">
+              <div class="experiencia-card__icono"></div>
+              <h3 class="experiencia-card__titulo">Pinta tu alebrije</h3>
+              <p class="experiencia-card__descripcion">
+                La experiencia más popular. Pinta una pieza de copal ya tallada con patrones zapotecos. ¡Te la llevas a casa!
+              </p>
+              <div class="experiencia-card__duracion">⏱ Aprox. 2 horas</div>
+              <ul class="experiencia-card__incluye">
+                <li>Pieza de copal tallada incluida</li>
+                <li>Pinturas y pinceles</li>
+                <li>Guía personalizada por artesano</li>
+                <li>Tu pieza pintada para llevar a casa</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         4. GALERÍA DE AMBIENTE
+    ============================== -->
+    <section class="seccion seccion--blanco">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-encabezado--centrado" data-animar="subir">
+          <p class="eyebrow eyebrow-linea">El ambiente</p>
+          <h2 class="seccion-titulo">Un lugar que inspira</h2>
+        </div>
+
+        <div class="galeria-ambiente" data-animar="subir">
+          <div class="galeria-ambiente__item">
+            <img src="/assets/img/ambiente-1.jpg" alt="Interior del taller artesanal con piezas en proceso" loading="lazy" />
+          </div>
+          <div class="galeria-ambiente__item">
+            <img src="/assets/img/ambiente-2.jpg" alt="Artesano trabajando en una figura de copal" loading="lazy" />
+          </div>
+          <div class="galeria-ambiente__item">
+            <img src="/assets/img/ambiente-3.jpg" alt="Detalle de pinturas y pinceles sobre mesa de trabajo" loading="lazy" />
+          </div>
+          <div class="galeria-ambiente__item">
+            <img src="/assets/img/ambiente-4.jpg" alt="Vista exterior del taller en San Martín Tilcajete" loading="lazy" />
+          </div>
+          <div class="galeria-ambiente__item">
+            <img src="/assets/img/ambiente-5.jpg" alt="Piezas de alebrije terminadas en galería" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         5. FORMULARIO DE RESERVACIÓN
+    ============================== -->
+    <section id="formulario-reservacion" class="seccion reservacion">
+      <div class="contenedor reservacion__grid">
+
+        <!-- Panel izquierdo: info motivacional -->
+        <div class="reservacion__info" data-animar="izquierda">
+          <p class="eyebrow eyebrow-linea">Reserva tu lugar</p>
+          <h2>Cuéntanos cuándo y cómo quieres venir</h2>
+          <p>
+            Llena el formulario y te contactaremos por WhatsApp para confirmar
+            tu visita. Recuerda que necesitamos al menos 2 días de anticipación
+            para preparar todo.
+          </p>
+
+          <div class="reservacion__datos-rapidos">
+            <div class="reservacion__dato">
+              <span class="reservacion__dato-icono"></span>
+              <span>Respuesta de confirmación en menos de 24 horas</span>
+            </div>
+            <div class="reservacion__dato">
+              <span class="reservacion__dato-icono"></span>
+              <span>Reserva con mínimo 2 días de anticipación</span>
+            </div>
+            <div class="reservacion__dato">
+              <span class="reservacion__dato-icono"></span>
+              <span>Grupos de cualquier tamaño bienvenidos</span>
+            </div>
+            <div class="reservacion__dato">
+              <span class="reservacion__dato-icono"></span>
+              <span>[Pueblo], Oaxaca · a 40 min de la ciudad</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel derecho: formulario -->
+        <div data-animar="derecha">
+          <div class="formulario-reservacion">
+            <h3 class="formulario-reservacion__titulo">Datos de tu visita</h3>
+
+            <form data-reservacion-form novalidate>
+
+              <!-- Tipo de visita (selector visual) -->
+              <div class="form-grupo">
+                <label class="form-label">Tipo de visita <span>*</span></label>
+                <div class="tipo-visita-grid">
+
+                  <div class="tipo-visita-opcion">
+                    <input type="radio" id="tipo-explicacion" name="tipo_visita" value="explicacion" />
+                    <label for="tipo-explicacion" class="tipo-visita-opcion__label">
+                      <span class="tipo-visita-opcion__icono"></span>
+                      <span class="tipo-visita-opcion__texto">Recorrido con explicación</span>
+                    </label>
+                  </div>
+
+                  <div class="tipo-visita-opcion">
+                    <input type="radio" id="tipo-solo-ver" name="tipo_visita" value="solo_ver" />
+                    <label for="tipo-solo-ver" class="tipo-visita-opcion__label">
+                      <span class="tipo-visita-opcion__icono"></span>
+                      <span class="tipo-visita-opcion__texto">Solo ver las piezas</span>
+                    </label>
+                  </div>
+
+                  <div class="tipo-visita-opcion">
+                    <input type="radio" id="tipo-pinta" name="tipo_visita" value="pinta_alebrije" />
+                    <label for="tipo-pinta" class="tipo-visita-opcion__label">
+                      <span class="tipo-visita-opcion__icono"></span>
+                      <span class="tipo-visita-opcion__texto">Pinta tu alebrije</span>
+                    </label>
+                  </div>
+
+                </div>
+                <span class="form-error" data-error-tipo-visita></span>
+              </div>
+
+              <!-- Fecha y hora -->
+              <div class="form-grupo form-grupo--doble">
+                <div>
+                  <label for="fecha" class="form-label">Fecha <span>*</span></label>
+                  <input
+                    type="date"
+                    id="fecha"
+                    name="fecha"
+                    class="form-input"
+                    data-fecha-reservacion
+                    required
+                  />
+                  <span class="form-error">Selecciona una fecha válida.</span>
+                </div>
+                <div>
+                  <label for="hora" class="form-label">Hora preferida <span>*</span></label>
+                  <select id="hora" name="hora" class="form-select" required>
+                    <option value="" disabled selected>Selecciona</option>
+                    <option>9:00 am</option>
+                    <option>9:30 am</option>
+                    <option>10:00 am</option>
+                    <option>10:30 am</option>
+                    <option>11:00 am</option>
+                    <option>11:30 am</option>
+                    <option>12:00 pm</option>
+                    <option>12:30 pm</option>
+                    <option>1:00 pm</option>
+                    <option>1:30 pm</option>
+                    <option>2:00 pm</option>
+                    <option>2:30 pm</option>
+                    <option>3:00 pm</option>
+                    <option>3:30 pm</option>
+                    <option>4:00 pm</option>
+                    <option>4:30 pm</option>
+                  </select>
+                  <span class="form-error">Selecciona una hora.</span>
+                </div>
+              </div>
+
+              <!-- Número de personas -->
+              <div class="form-grupo">
+                <label for="personas" class="form-label">Número de personas <span>*</span></label>
+                <input
+                  type="text"
+                  id="personas"
+                  name="personas"
+                  class="form-input"
+                  placeholder="Ej: 4 adultos y 2 niños"
+                  required
+                />
+                <span class="form-error">Indica cuántas personas visitarán.</span>
+              </div>
+
+              <!-- Datos de contacto -->
+              <div class="form-grupo">
+                <label for="nombre" class="form-label">Nombre completo <span>*</span></label>
+                <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Tu nombre" required />
+                <span class="form-error">Tu nombre es requerido.</span>
+              </div>
+
+              <div class="form-grupo form-grupo--doble">
+                <div>
+                  <label for="correo" class="form-label">Correo electrónico <span>*</span></label>
+                  <input type="email" id="correo" name="correo" class="form-input" placeholder="tucorreo@email.com" required />
+                  <span class="form-error">Correo inválido.</span>
+                </div>
+                <div>
+                  <label for="telefono" class="form-label">Teléfono / WhatsApp <span>*</span></label>
+                  <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="+52 951 000 0000" required />
+                  <span class="form-error">Número inválido.</span>
+                </div>
+              </div>
+
+              <!-- Mensaje adicional -->
+              <div class="form-grupo">
+                <label for="mensaje" class="form-label">Comentario adicional <span style="color:var(--texto-suave); font-weight:400;">(opcional)</span></label>
+                <textarea id="mensaje" name="mensaje" class="form-textarea" placeholder="¿Tienes alguna petición especial, necesidad de accesibilidad, o algo que quieras decirnos?"></textarea>
+              </div>
+
+              <!-- Aviso de privacidad -->
+              <p class="form-aviso">
+                🔒 Tus datos serán utilizados únicamente para confirmar tu reservación
+                y no serán compartidos con terceros. Al enviar este formulario aceptas
+                nuestro <a href="/aviso-de-privacidad" style="color:var(--color-barro);">aviso de privacidad</a>.
+              </p>
+
+              <!-- Botón de envío -->
+              <button type="submit" class="boton boton--primario form-submit">
+                <span class="form-submit__icono"></span>
+                Enviar reservación por WhatsApp
+              </button>
+
+            </form>
+
+            <!-- Estado de éxito (oculto hasta enviar) -->
+            <div class="formulario-exito" data-reservacion-exito>
+              <div class="formulario-exito__icono">✅</div>
+              <h3>¡Reservación enviada!</h3>
+              <p>
+                Abrimos WhatsApp con tu solicitud lista. En breve recibirás la
+                confirmación de tu visita. ¡Te esperamos en el taller!
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         6. MAPA
+    ============================== -->
+    <section class="seccion mapa-seccion">
+      <div class="contenedor">
+        <div class="mapa-seccion__grid">
+
+          <div class="mapa-seccion__panel" data-animar="izquierda">
+            <p class="eyebrow">Cómo llegar</p>
+            <h2>Estamos en<br />[Pueblo], Oaxaca</h2>
+
+            <div class="mapa-dato">
+              <span class="mapa-dato__label">Dirección</span>
+              <span class="mapa-dato__valor">Calle [Nombre] #0, [Pueblo], Oaxaca, México</span>
+            </div>
+            <div class="mapa-dato">
+              <span class="mapa-dato__label">Desde la ciudad de Oaxaca</span>
+              <span class="mapa-dato__valor">40 minutos en coche por la carretera 175</span>
+            </div>
+            <div class="mapa-dato">
+              <span class="mapa-dato__label">Horario</span>
+              <span class="mapa-dato__valor">Lunes – Domingo · 9:00 am – 6:00 pm</span>
+            </div>
+            <div class="mapa-dato">
+              <span class="mapa-dato__label">Teléfono</span>
+              <span class="mapa-dato__valor">951 000 00 00</span>
+            </div>
+
+            <a
+              href="https://maps.google.com/?q=San+Martín+Tilcajete+Oaxaca"
+              target="_blank"
+              rel="noopener"
+              class="boton boton--sobre-oscuro"
+              style="margin-top:auto; width:fit-content;"
+            >
+              Abrir en Google Maps
+            </a>
+          </div>
+
+          <div class="mapa-seccion__iframe-wrap" data-animar="derecha">
+            <iframe
+              title="Ubicación del taller en [Pueblo], Oaxaca"
+              src="https://www.google.com/maps?q=San+Martín+Tilcajete,+Oaxaca&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grid">
+        <div>
+          <img src="/assets/img/logo.png" alt="Taller [Nombre]" class="footer__logo-img" />
+          <p class="footer__descripcion">
+            Talla en madera y arte popular zapoteco, hecho a mano en Oaxaca, México.
+          </p>
+          <div class="footer__redes">
+            <a href="#" class="footer__red" aria-label="Facebook">FB</a>
+            <a href="#" class="footer__red" aria-label="Instagram">IG</a>
+            <a href="#" class="footer__red" aria-label="TikTok">TT</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__columna-titulo">Explorar</p>
+          <ul class="footer__lista">
+            <li><a href="/nosotros">Nosotros</a></li>
+            <li><a href="/proceso">El Proceso</a></li>
+            <li><a href="/galeria">Galería</a></li>
+            <li><a href="/visitanos">Visítanos</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__columna-titulo">Contacto</p>
+          <ul class="footer__lista">
+            <li>951 000 00 00</li>
+            <li>contacto@nombredeltaller.com</li>
+            <li>[Pueblo], Oaxaca, México</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__pie">
+        <p>&copy; 2026 Taller [Nombre]. Todos los derechos reservados.</p>
+        <div class="footer__pie-links">
+          <a href="/aviso-de-privacidad">Aviso de privacidad</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <div class="whatsapp-flotante">
+    <span class="whatsapp-flotante__tooltip">¿Tienes dudas? Escríbenos</span>
+    <a
+      href="#"
+      target="_blank"
+      rel="noopener"
+      class="whatsapp-flotante__burbuja"
+      data-whatsapp-link
+      aria-label="Escríbenos por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.01 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.06L2 22l5.06-1.33A9.93 9.93 0 0 0 12.01 22C17.54 22 22 17.52 22 12S17.54 2 12.01 2zm0 18.06c-1.61 0-3.16-.43-4.5-1.24l-.32-.19-3.34.88.89-3.26-.21-.34A8.04 8.04 0 0 1 3.96 12c0-4.44 3.61-8.05 8.05-8.05S20.06 7.56 20.06 12s-3.61 8.06-8.05 8.06zm4.41-6.03c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.12-.12.27-.31.4-.47.13-.16.17-.27.26-.45.08-.18.04-.34-.04-.46-.08-.12-.66-1.6-.84-2.06-.18-.46-.36-.39-.5-.4-.13-.01-.28-.01-.42-.01-.15 0-.38.06-.59.31-.21.25-.81.79-.81 1.92 0 1.13.83 2.23.95 2.39.12.16 1.65 2.54 4.06 3.55 2 .83 2.4.66 2.83.6.43-.06 1.43-.59 1.63-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/assets/js/constants.js"></script>
+  <script src="/assets/js/i18n/es.js"></script>
+  <script src="/assets/js/i18n/en.js"></script>
+  <script src="/assets/js/i18n.js"></script>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/reservaciones.js"></script>
+</body>
+</html>
