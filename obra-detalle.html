@@ -34,7 +34,7 @@
   </head>
   <body>
     <!-- HEADER -->
-    <header class="header">
+    <header class="header header--hero-claro">
       <div class="contenedor header__interior">
         <a href="/" class="header__logo">
           <img
@@ -204,12 +204,24 @@
       </a>
     </div>
 
+    <!-- ============================================================
+         SCRIPTS - ORDEN CORRECTO
+    ============================================================ -->
+    <!-- 1. CONSTANTES Y DICCIONARIOS -->
     <script src="/assets/js/constants.js"></script>
     <script src="/assets/js/es.js"></script>
     <script src="/assets/js/en.js"></script>
+    
+    <!-- 2. SISTEMA DE IDIOMAS -->
     <script src="/assets/js/i18n.js"></script>
+    
+    <!-- 3. FUNCIONALIDADES GENERALES -->
     <script src="/assets/js/main.js"></script>
+    
+    <!-- 4. CATÁLOGO DE OBRAS (expone window.OBRAS y window.getObraById) -->
     <script src="/assets/js/obras.js"></script>
+    
+    <!-- 5. DETALLE DE OBRA (depende de obras.js) -->
     <script src="/assets/js/obra-detalle.js"></script>
   </body>
 </html>

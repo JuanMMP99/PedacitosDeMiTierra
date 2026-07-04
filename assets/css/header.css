@@ -226,3 +226,76 @@
   transform: scale(1);
 }
 
+/* ── Header con fondo claro solo en el hero ── */
+
+.header--hero-claro {
+  background-color: var(--color-hueso);
+  box-shadow: 0 4px 24px -8px rgba(58, 46, 38, 0.18);
+  padding-block: 0.85rem;
+}
+
+.header--hero-claro .header__logo-img {
+  height: clamp(50px, 6.5vw, 66px);
+}
+
+/* Texto del menú en color oscuro */
+.header--hero-claro .header__nav-link {
+  color: var(--texto-principal);
+}
+
+.header--hero-claro .header__nav-link:hover {
+  color: var(--color-barro);
+}
+
+.header--hero-claro .header__nav-link.activo {
+  color: var(--color-barro);
+}
+
+.header--hero-claro .header__nav-link.activo::after {
+  background-color: var(--color-barro);
+}
+
+/* Selector de idioma */
+.header--hero-claro .selector-idioma button {
+  color: var(--texto-suave);
+}
+
+.header--hero-claro .selector-idioma button.idioma-activo {
+  color: var(--color-cacao-oscuro);
+  background-color: rgba(122, 105, 93, 0.12);
+}
+
+/* Menú hamburguesa */
+.header--hero-claro .boton-menu-movil span {
+  background-color: var(--texto-principal);
+}
+
+/* Carrito */
+.header--hero-claro .header__carrito {
+  color: var(--texto-principal);
+}
+
+.header--hero-claro .header__carrito:hover {
+  color: var(--color-barro);
+}
+
+.header--hero-claro .header__carrito-badge {
+  background: var(--color-oxido);
+  color: var(--color-blanco);
+}
+
+/* Al hacer scroll, se vuelve transparente (estilo original) */
+.header--hero-claro.header--flotante {
+  background-color: rgba(242, 232, 225, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Menú móvil en estas páginas */
+.header--hero-claro .menu-movil {
+  background-color: var(--color-hueso);
+}
+
+.header--hero-claro .menu-movil__link {
+  color: var(--texto-principal);
+}

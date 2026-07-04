@@ -30,7 +30,7 @@ if (window.__OBRAS_INICIALIZADO) {
         "Alebrije tallado en madera de copal, pintado a mano con motivos tradicionales.",
       precio: 1250,
       precioTexto: "$1,250 MXN",
-      imagen: "/assets/img/piezas-coleccion.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["alebrije", "venado", "copal", "artesanal"],
@@ -43,7 +43,7 @@ if (window.__OBRAS_INICIALIZADO) {
         "Majestuoso jaguar tallado en copal con detalles pintados a mano.",
       precio: 1800,
       precioTexto: "$1,800 MXN",
-      imagen: "/assets/img/nosotros-artesana-pieza.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: true,
       tags: ["alebrije", "jaguar", "copal", "artesanal"],
@@ -56,7 +56,7 @@ if (window.__OBRAS_INICIALIZADO) {
         "Águila real tallada en madera de copal, símbolo de fuerza y libertad.",
       precio: 1500,
       precioTexto: "$1,500 MXN",
-      imagen: "/assets/img/piezas-cactus.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: false,
       especial: false,
       tags: ["alebrije", "aguila", "copal", "artesanal"],
@@ -68,7 +68,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Coyote tallado y pintado a mano con colores vibrantes.",
       precio: 1100,
       precioTexto: "$1,100 MXN",
-      imagen: "/assets/img/nosotros-sirena.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["alebrije", "coyote", "copal", "artesanal"],
@@ -82,7 +82,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Toro tallado en madera de copal con acabado natural.",
       precio: 850,
       precioTexto: "$850 MXN",
-      imagen: "/assets/img/proceso-talla-1.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["figura", "toro", "copal", "natural"],
@@ -94,7 +94,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Venado tallado en copal con decoración zapoteca.",
       precio: 950,
       precioTexto: "$950 MXN",
-      imagen: "/assets/img/proceso-talla-2.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["figura", "venado", "copal", "zapoteca"],
@@ -106,7 +106,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Cactus de copal con flores pintadas a mano.",
       precio: 780,
       precioTexto: "$780 MXN",
-      imagen: "/assets/img/piezas-cactus.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["figura", "cactus", "copal", "decoracion"],
@@ -120,7 +120,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Máscara tallada en copal con pintura tradicional zapoteca.",
       precio: 650,
       precioTexto: "$650 MXN",
-      imagen: "/assets/img/nosotros-retrato.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["mascara", "decoracion", "copal", "zapoteca"],
@@ -132,7 +132,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Plato de madera de copal decorado con patrones zapotecos.",
       precio: 450,
       precioTexto: "$450 MXN",
-      imagen: "/assets/img/nosotros-nina-cactus.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: false,
       tags: ["plato", "decoracion", "copal", "zapoteca"],
@@ -147,7 +147,7 @@ if (window.__OBRAS_INICIALIZADO) {
         "Alebrije dragón tallado en copal, pieza única de edición limitada.",
       precio: 3500,
       precioTexto: "$3,500 MXN",
-      imagen: "/assets/img/nosotros-sirena.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: true,
       tags: ["alebrije", "dragon", "edicion-limitada", "especial"],
@@ -159,7 +159,7 @@ if (window.__OBRAS_INICIALIZADO) {
       descripcion: "Sirena tallada en copal de gran formato, pieza única.",
       precio: 4200,
       precioTexto: "$4,200 MXN",
-      imagen: "/assets/img/nosotros-visitantes.jpg",
+      imagen: "/assets/img/PULPO.png",
       disponible: true,
       especial: true,
       tags: ["figura", "sirena", "gran-formato", "especial"],
@@ -302,12 +302,15 @@ if (window.__OBRAS_INICIALIZADO) {
         : 'disabled style="opacity:0.5;cursor:not-allowed;"';
       var estadoTexto = obra.disponible ? "Disponible" : "Agotado";
 
+      // ⚠️ ESTA ES LA LÍNEA CLAVE - Asegúrate que tenga ?id=
+      //  Por esto (Ruta relativa, removiendo el primer "/")
       html +=
-        '<a href="/obra-detalle.html?id=' +
+        '<a href="obra-detalle?id=' +
         obra.id +
         '" class="obra-card" data-id="' +
         obra.id +
         '" role="listitem">';
+
       html += '  <div class="obra-card__imagen">';
       html +=
         '    <img src="' +
@@ -521,4 +524,7 @@ if (window.__OBRAS_INICIALIZADO) {
   window.cargarMasObras = cargarMasObras;
 
   console.log("obras.js inicializado correctamente.");
+  // Exponer OBRAS globalmente para que obra-detalle.js pueda acceder
+  window.OBRAS = OBRAS;
+  window.getObras = getObras;
 }

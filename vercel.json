@@ -7,6 +7,7 @@
     { "source": "/galeria",             "destination": "/galeria.html"          },
     { "source": "/obras",               "destination": "/obras.html"            },
     { "source": "/obra-detalle",        "destination": "/obra-detalle.html"     },
+    { "source": "/carrito",             "destination": "/carrito.html"          },
     { "source": "/visitanos",           "destination": "/visitanos.html"        },
     { "source": "/contacto",            "destination": "/contacto.html"         }
   ],

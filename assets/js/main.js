@@ -22,12 +22,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
 /* ===== HEADER COMPACTO AL HACER SCROLL ===== */
 function inicializarHeaderScroll() {
-  const header = document.querySelector(".header");
+  var header = document.querySelector(".header");
   if (!header) return;
 
-  const UMBRAL = 40;
-  const alScrollear = () => {
-    header.classList.toggle("header--flotante", window.scrollY > UMBRAL);
+  var UMBRAL = 40;
+
+  // Si el header tiene la clase "header--hero-claro", solo aplicamos el efecto flotante
+  // pero mantenemos el fondo claro hasta que haga scroll
+  var alScrollear = function () {
+    if (header.classList.contains("header--hero-claro")) {
+      // Cuando hace scroll, se vuelve flotante (transparente con blur)
+      header.classList.toggle("header--flotante", window.scrollY > UMBRAL);
+    } else {
+      // Comportamiento normal
+      header.classList.toggle("header--flotante", window.scrollY > UMBRAL);
+    }
   };
 
   alScrollear();
@@ -77,7 +86,7 @@ function inicializarAnimacionesScroll() {
         }
       });
     },
-    { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    { threshold: 0.15, rootMargin: "0px 0px -60px 0px" },
   );
 
   elementos.forEach((el) => observador.observe(el));
@@ -89,8 +98,9 @@ function inicializarWhatsApp() {
   if (!link || typeof TALLER === "undefined") return;
 
   const idioma = (typeof I18N !== "undefined" && I18N.idiomaActual()) || "es";
-  const mensaje = TALLER.contacto.whatsapp.mensajePredeterminado[idioma]
-    || TALLER.contacto.whatsapp.mensajePredeterminado.es;
+  const mensaje =
+    TALLER.contacto.whatsapp.mensajePredeterminado[idioma] ||
+    TALLER.contacto.whatsapp.mensajePredeterminado.es;
 
   const url = `https://api.whatsapp.com/send/?phone=${TALLER.contacto.whatsapp.numero}&text=${encodeURIComponent(mensaje)}&type=phone_number&app_absent=0`;
   link.setAttribute("href", url);
@@ -106,7 +116,9 @@ function inicializarNewsletter() {
 
     // TODO: conectar a un servicio real (Mailchimp, Brevo, endpoint propio, etc.)
     // Por ahora solo confirma visualmente el registro.
-    const confirmacion = form.parentElement.querySelector(".newsletter__confirmacion");
+    const confirmacion = form.parentElement.querySelector(
+      ".newsletter__confirmacion",
+    );
     if (confirmacion) {
       confirmacion.classList.add("visible");
       form.reset();
@@ -119,13 +131,15 @@ function inicializarNewsletter() {
 function marcarNavActivo() {
   const rutaActual = window.location.pathname.replace(/\/$/, "") || "/";
 
-  document.querySelectorAll(".header__nav-link, .menu-movil__link").forEach((link) => {
-    const rutaLink = link.getAttribute("href")?.replace(/\/$/, "") || "/";
-    if (rutaLink === rutaActual) {
-      link.classList.add("activo");
-      link.setAttribute("aria-current", "page");
-    }
-  });
+  document
+    .querySelectorAll(".header__nav-link, .menu-movil__link")
+    .forEach((link) => {
+      const rutaLink = link.getAttribute("href")?.replace(/\/$/, "") || "/";
+      if (rutaLink === rutaActual) {
+        link.classList.add("activo");
+        link.setAttribute("aria-current", "page");
+      }
+    });
 }
 
 /* ===== CARRUSEL DEL HERO ===== */
@@ -142,7 +156,9 @@ function inicializarCarruselHero() {
   let indiceActual = 0;
   let temporizador = null;
 
-  const prefiereMenosMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const prefiereMenosMovimiento = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
 
   function irASlide(nuevoIndice) {
     if (nuevoIndice === indiceActual) {
