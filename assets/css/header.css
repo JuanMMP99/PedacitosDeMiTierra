@@ -179,3 +179,50 @@
   display: flex;
   gap: var(--space-md);
 }
+
+/* ── Carrito en header ── */
+
+.header__carrito {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-size: 1.2rem;
+  color: var(--texto-principal);
+  text-decoration: none;
+  transition: color var(--duracion-rapida);
+  margin-left: var(--space-sm);
+}
+
+.header__carrito:hover {
+  color: var(--color-barro);
+}
+
+.header__carrito-icono {
+  font-size: 1.3rem;
+}
+
+.header__carrito-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: var(--color-oxido);
+  color: var(--color-blanco);
+  font-size: 0.6rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 99px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--duracion-rapida) var(--ease-suave);
+}
+
+.header__carrito-badge:not(.visible) {
+  transform: scale(0);
+}
+
+.header__carrito-badge.visible {
+  transform: scale(1);
+}
+

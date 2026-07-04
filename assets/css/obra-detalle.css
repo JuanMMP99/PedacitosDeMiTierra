@@ -1,0 +1,222 @@
+/* ─────────────────────────────────────────────
+   obra-detalle.css
+   Estilos para el detalle de una obra.
+───────────────────────────────────────────── */
+
+.obra-detalle__breadcrumb {
+  margin-bottom: var(--space-lg);
+}
+
+.obra-detalle__breadcrumb a {
+  color: var(--texto-suave);
+  font-size: var(--fs-cuerpo-sm);
+  transition: color var(--duracion-rapida);
+}
+
+.obra-detalle__breadcrumb a:hover {
+  color: var(--color-barro);
+}
+
+.obra-detalle__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+@media (min-width: 880px) {
+  .obra-detalle__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── Imagen ── */
+.obra-detalle__imagen {
+  border-radius: var(--radio-lg);
+  overflow: hidden;
+  background-color: var(--color-arena);
+  position: relative;
+}
+
+.obra-detalle__imagen img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.obra-detalle__badge {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  background: var(--color-barro);
+  color: var(--color-blanco);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.4em 1em;
+  border-radius: 99px;
+}
+
+.obra-detalle__badge--especial {
+  background: var(--color-oxido);
+}
+
+.obra-detalle__badge--agotado {
+  background: var(--texto-suave);
+}
+
+/* ── Info ── */
+.obra-detalle__categoria {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-barro);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.obra-detalle__nombre {
+  font-size: var(--fs-display-lg);
+  line-height: 1.1;
+  margin-bottom: var(--space-sm);
+}
+
+.obra-detalle__precio {
+  font-size: var(--fs-display-md);
+  font-weight: 700;
+  color: var(--color-cacao);
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.obra-detalle__descripcion {
+  color: var(--texto-suave);
+  font-size: var(--fs-cuerpo-lg);
+  line-height: 1.7;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid rgba(232, 101, 49, 0.15);
+}
+
+.obra-detalle__estado {
+  display: inline-block;
+  padding: 0.3em 1em;
+  border-radius: 99px;
+  font-size: var(--fs-cuerpo-sm);
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.obra-detalle__estado--disponible {
+  background: rgba(55, 64, 1, 0.12);
+  color: var(--color-verde);
+}
+
+.obra-detalle__estado--agotado {
+  background: rgba(232, 65, 47, 0.12);
+  color: var(--color-oxido);
+}
+
+.obra-detalle__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+.obra-detalle__tag {
+  font-size: var(--fs-cuerpo-sm);
+  color: var(--texto-suave);
+  background: var(--color-hueso);
+  padding: 0.2em 0.8em;
+  border-radius: 99px;
+  border: 1px solid rgba(232, 101, 49, 0.15);
+}
+
+.obra-detalle__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid rgba(232, 101, 49, 0.15);
+}
+
+.obra-detalle__btn-carrito {
+  background: var(--degradado-boton);
+  color: var(--color-hueso);
+  border: none;
+  border-radius: var(--radio-md);
+  padding: 0.8em 2em;
+  font-family: var(--font-cuerpo);
+  font-size: var(--fs-cuerpo-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--duracion-rapida) var(--ease-suave),
+    background var(--duracion-rapida) var(--ease-suave);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.obra-detalle__btn-carrito:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: var(--degradado-boton-hover);
+}
+
+.obra-detalle__btn-carrito:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.obra-detalle__btn-carrito.agregado {
+  background: var(--color-verde);
+}
+
+.obra-detalle__btn-whatsapp {
+  background: #25d366;
+  color: var(--color-blanco);
+  border: none;
+  border-radius: var(--radio-md);
+  padding: 0.8em 2em;
+  font-family: var(--font-cuerpo);
+  font-size: var(--fs-cuerpo-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--duracion-rapida) var(--ease-suave),
+    background var(--duracion-rapida) var(--ease-suave);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  text-decoration: none;
+}
+
+.obra-detalle__btn-whatsapp:hover {
+  transform: translateY(-2px);
+  background: #20b85a;
+}
+
+/* ── Obras relacionadas ── */
+
+.obras-relacionadas .obras-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (min-width: 640px) {
+  .obras-relacionadas .obras-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .obras-relacionadas .obras-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.obras-relacionadas .obra-card {
+  background-color: var(--color-blanco);
+}
